@@ -1,5 +1,11 @@
 # LangCount
 
+<p align="center">
+
+[Live Site!](https://monsterazi.github.io/LangCount/)
+
+</p>
+
 Static dashboard showing GitHub repository counts for every programming
 language recognized by [GitHub Linguist](https://github.com/github-linguist/linguist).
 A scheduled GitHub Action refreshes the data daily; the frontend is
