@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T04:18:52Z",
+  "last_updated": "2026-12-20T04:07:02Z",
   "total_languages": 589,
   "model": {
     "formula": "N_future = N_now * (1 + dt/A) ** alpha",
@@ -15,991 +15,991 @@
     {
       "rank": 1,
       "language": "JavaScript",
-      "count": 50092008,
+      "count": 50122810,
       "first_public": 1995,
-      "pred_1y": 61687481,
-      "pred_5y": 129153129
+      "pred_1y": 61723595,
+      "pred_5y": 129216723
     },
     {
       "rank": 2,
       "language": "Python",
-      "count": 37979217,
+      "count": 38024361,
       "first_public": 1991,
-      "pred_1y": 46770779,
-      "pred_5y": 97922501
+      "pred_1y": 46824993,
+      "pred_5y": 98026893
     },
     {
       "rank": 3,
       "language": "Java",
-      "count": 22308732,
+      "count": 22314066,
       "first_public": 1995,
-      "pred_1y": 27472835,
-      "pred_5y": 57519007
+      "pred_1y": 27478594,
+      "pred_5y": 57525715
     },
     {
       "rank": 4,
       "language": "TypeScript",
-      "count": 20800626,
+      "count": 20821382,
       "first_public": 2012,
-      "pred_1y": 26943030,
-      "pred_5y": 65894882
+      "pred_1y": 26968689,
+      "pred_5y": 65948639
     },
     {
       "rank": 5,
       "language": "C#",
-      "count": 8009905,
+      "count": 8013201,
       "first_public": 2000,
-      "pred_1y": 9864066,
-      "pred_5y": 20652083
+      "pred_1y": 9867834,
+      "pred_5y": 20658051
     },
     {
       "rank": 6,
       "language": "C++",
-      "count": 7488110,
+      "count": 7491942,
       "first_public": 1985,
-      "pred_1y": 9221484,
-      "pred_5y": 19306729
+      "pred_1y": 9225931,
+      "pred_5y": 19314244
     },
     {
       "rank": 7,
       "language": "PHP",
-      "count": 6602130,
+      "count": 6603718,
       "first_public": 1995,
-      "pred_1y": 8130414,
-      "pred_5y": 17022391
+      "pred_1y": 8132130,
+      "pred_5y": 17024401
     },
     {
       "rank": 8,
       "language": "C",
-      "count": 4572660,
+      "count": 4575052,
       "first_public": 1972,
-      "pred_1y": 5631155,
-      "pred_5y": 11789772
+      "pred_1y": 5633935,
+      "pred_5y": 11794495
     },
     {
       "rank": 9,
       "language": "Shell",
-      "count": 3479217,
+      "count": 3480731,
       "first_public": 1977,
-      "pred_1y": 4284598,
-      "pred_5y": 8970528
+      "pred_1y": 4286336,
+      "pred_5y": 8973333
     },
     {
       "rank": 10,
       "language": "Ruby",
-      "count": 2976782,
+      "count": 2976848,
       "first_public": 1995,
-      "pred_1y": 3665858,
-      "pred_5y": 7675091
+      "pred_1y": 3665831,
+      "pred_5y": 7674321
     },
     {
       "rank": 11,
       "language": "Go",
-      "count": 2678497,
+      "count": 2680227,
       "first_public": 2009,
-      "pred_1y": 3326554,
-      "pred_5y": 7152397
+      "pred_1y": 3328596,
+      "pred_5y": 7156074
     },
     {
       "rank": 12,
       "language": "Kotlin",
-      "count": 2623622,
+      "count": 2627837,
       "first_public": 2011,
-      "pred_1y": 3345354,
-      "pred_5y": 7802062
+      "pred_1y": 3350594,
+      "pred_5y": 7813328
     },
     {
       "rank": 13,
       "language": "Dart",
-      "count": 2273165,
+      "count": 2274765,
       "first_public": 2011,
-      "pred_1y": 2898490,
-      "pred_5y": 6759882
+      "pred_1y": 2900414,
+      "pred_5y": 6763542
     },
     {
       "rank": 14,
       "language": "Swift",
-      "count": 1817355,
+      "count": 1818967,
       "first_public": 2014,
-      "pred_1y": 2446330,
-      "pred_5y": 6699847
+      "pred_1y": 2448353,
+      "pred_5y": 6704225
     },
     {
       "rank": 15,
       "language": "Rust",
-      "count": 1621408,
+      "count": 1626001,
       "first_public": 2010,
-      "pred_1y": 2038857,
-      "pred_5y": 4556230
+      "pred_1y": 2044559,
+      "pred_5y": 4568470
     },
     {
       "rank": 16,
       "language": "R",
-      "count": 1174237,
+      "count": 1174454,
       "first_public": 1993,
-      "pred_1y": 1446053,
-      "pred_5y": 3027556
+      "pred_1y": 1446278,
+      "pred_5y": 3027745
     },
     {
       "rank": 17,
       "language": "Lua",
-      "count": 808820,
+      "count": 809719,
       "first_public": 1993,
-      "pred_1y": 996048,
-      "pred_5y": 2085395
+      "pred_1y": 997126,
+      "pred_5y": 2087458
     },
     {
       "rank": 18,
       "language": "Dockerfile",
-      "count": 713941,
+      "count": 714066,
       "first_public": 2013,
-      "pred_1y": 941471,
-      "pred_5y": 2428373
+      "pred_1y": 941587,
+      "pred_5y": 2428300
     },
     {
       "rank": 19,
       "language": "HCL",
-      "count": 710120,
+      "count": 710399,
       "first_public": 2014,
-      "pred_1y": 955888,
-      "pred_5y": 2617923
+      "pred_1y": 956206,
+      "pred_5y": 2618340
     },
     {
       "rank": 20,
       "language": "Objective-C",
-      "count": 545380,
+      "count": 545450,
       "first_public": 1984,
-      "pred_1y": 671626,
-      "pred_5y": 1406163
+      "pred_1y": 671693,
+      "pred_5y": 1406171
     },
     {
       "rank": 21,
       "language": "MATLAB",
-      "count": 515113,
+      "count": 515246,
       "first_public": 1984,
-      "pred_1y": 634353,
-      "pred_5y": 1328125
+      "pred_1y": 634498,
+      "pred_5y": 1328305
     },
     {
       "rank": 22,
       "language": "Makefile",
-      "count": 440765,
+      "count": 440853,
       "first_public": 1976,
-      "pred_1y": 542795,
-      "pred_5y": 1136432
+      "pred_1y": 542887,
+      "pred_5y": 1136520
     },
     {
       "rank": 23,
       "language": "PowerShell",
-      "count": 417715,
+      "count": 418223,
       "first_public": 2006,
-      "pred_1y": 514409,
-      "pred_5y": 1077002
+      "pred_1y": 515020,
+      "pred_5y": 1078180
     },
     {
       "rank": 24,
       "language": "Solidity",
-      "count": 303653,
+      "count": 303713,
       "first_public": 2014,
-      "pred_1y": 408745,
-      "pred_5y": 1119445
+      "pred_1y": 408802,
+      "pred_5y": 1119405
     },
     {
       "rank": 25,
       "language": "GDScript",
-      "count": 272967,
+      "count": 273616,
       "first_public": 2014,
-      "pred_1y": 367439,
-      "pred_5y": 1006318
+      "pred_1y": 368291,
+      "pred_5y": 1008475
     },
     {
       "rank": 26,
       "language": "ShaderLab",
-      "count": 263971,
+      "count": 264032,
       "first_public": 2005,
-      "pred_1y": 325076,
-      "pred_5y": 680601
+      "pred_1y": 325141,
+      "pred_5y": 680675
     },
     {
       "rank": 27,
       "language": "Scala",
-      "count": 262067,
+      "count": 262061,
       "first_public": 2003,
-      "pred_1y": 322731,
-      "pred_5y": 675692
+      "pred_1y": 322714,
+      "pred_5y": 675594
     },
     {
       "rank": 28,
       "language": "Assembly",
-      "count": 224221,
+      "count": 224336,
       "first_public": 1949,
-      "pred_1y": 276124,
-      "pred_5y": 578113
+      "pred_1y": 276258,
+      "pred_5y": 578339
     },
     {
       "rank": 29,
       "language": "Perl",
-      "count": 189767,
+      "count": 189805,
       "first_public": 1987,
-      "pred_1y": 233695,
-      "pred_5y": 489280
+      "pred_1y": 233735,
+      "pred_5y": 489318
     },
     {
       "rank": 30,
       "language": "Verilog",
-      "count": 182917,
+      "count": 183112,
       "first_public": 1984,
-      "pred_1y": 225259,
-      "pred_5y": 471618
+      "pred_1y": 225493,
+      "pred_5y": 472063
     },
     {
       "rank": 31,
       "language": "TSQL",
-      "count": 179916,
+      "count": 179990,
       "first_public": 1987,
-      "pred_1y": 221564,
-      "pred_5y": 463881
+      "pred_1y": 221648,
+      "pred_5y": 464015
     },
     {
       "rank": 32,
       "language": "Batchfile",
-      "count": 177947,
+      "count": 178024,
       "first_public": 1981,
-      "pred_1y": 219139,
-      "pred_5y": 458804
+      "pred_1y": 219227,
+      "pred_5y": 458946
     },
     {
       "rank": 33,
       "language": "Haskell",
-      "count": 166386,
+      "count": 166401,
       "first_public": 1990,
-      "pred_1y": 204902,
-      "pred_5y": 428996
+      "pred_1y": 204914,
+      "pred_5y": 428982
     },
     {
       "rank": 34,
       "language": "Vim script",
-      "count": 164110,
+      "count": 164096,
       "first_public": 1991,
-      "pred_1y": 202099,
-      "pred_5y": 423128
+      "pred_1y": 202076,
+      "pred_5y": 423040
     },
     {
       "rank": 35,
       "language": "Hack",
       "count": 154312,
       "first_public": 2014,
-      "pred_1y": 207718,
-      "pred_5y": 568885
+      "pred_1y": 207706,
+      "pred_5y": 568753
     },
     {
       "rank": 36,
       "language": "CMake",
-      "count": 141348,
+      "count": 141395,
       "first_public": 2000,
-      "pred_1y": 174068,
-      "pred_5y": 364440
+      "pred_1y": 174120,
+      "pred_5y": 364517
     },
     {
       "rank": 37,
       "language": "Elixir",
-      "count": 134758,
+      "count": 134794,
       "first_public": 2011,
-      "pred_1y": 171829,
-      "pred_5y": 400740
+      "pred_1y": 171868,
+      "pred_5y": 400782
     },
     {
       "rank": 38,
       "language": "Visual Basic .NET",
-      "count": 114675,
+      "count": 114673,
       "first_public": 2001,
-      "pred_1y": 141220,
-      "pred_5y": 295669
+      "pred_1y": 141214,
+      "pred_5y": 295627
     },
     {
       "rank": 39,
       "language": "Groovy",
-      "count": 112227,
+      "count": 112233,
       "first_public": 2003,
-      "pred_1y": 138206,
-      "pred_5y": 289357
+      "pred_1y": 138209,
+      "pred_5y": 289337
     },
     {
       "rank": 40,
       "language": "Processing",
-      "count": 103580,
+      "count": 103581,
       "first_public": 2001,
-      "pred_1y": 127557,
-      "pred_5y": 267062
+      "pred_1y": 127555,
+      "pred_5y": 267032
     },
     {
       "rank": 41,
       "language": "PLpgSQL",
-      "count": 101676,
+      "count": 101899,
       "first_public": 1998,
-      "pred_1y": 125212,
-      "pred_5y": 262153
+      "pred_1y": 125483,
+      "pred_5y": 262696
     },
     {
       "rank": 42,
       "language": "Clojure",
-      "count": 98253,
+      "count": 98264,
       "first_public": 2007,
-      "pred_1y": 120997,
-      "pred_5y": 253327
+      "pred_1y": 121007,
+      "pred_5y": 253325
     },
     {
       "rank": 43,
       "language": "Julia",
-      "count": 97555,
+      "count": 97590,
       "first_public": 2012,
-      "pred_1y": 126363,
-      "pred_5y": 309047
+      "pred_1y": 126402,
+      "pred_5y": 309102
     },
     {
       "rank": 44,
       "language": "Nix",
-      "count": 90342,
+      "count": 90394,
       "first_public": 2004,
-      "pred_1y": 111255,
-      "pred_5y": 232930
+      "pred_1y": 111315,
+      "pred_5y": 233036
     },
     {
       "rank": 45,
       "language": "Pascal",
-      "count": 81147,
+      "count": 81165,
       "first_public": 1970,
-      "pred_1y": 99931,
-      "pred_5y": 209223
+      "pred_1y": 99950,
+      "pred_5y": 209244
     },
     {
       "rank": 46,
       "language": "Emacs Lisp",
-      "count": 78191,
+      "count": 78214,
       "first_public": 1985,
-      "pred_1y": 96291,
-      "pred_5y": 201601
+      "pred_1y": 96316,
+      "pred_5y": 201636
     },
     {
       "rank": 47,
       "language": "Wolfram Language",
-      "count": 70363,
+      "count": 70351,
       "first_public": 1988,
-      "pred_1y": 86651,
-      "pred_5y": 181418
+      "pred_1y": 86634,
+      "pred_5y": 181365
     },
     {
       "rank": 48,
       "language": "VHDL",
-      "count": 69170,
+      "count": 69206,
       "first_public": 1983,
-      "pred_1y": 85182,
-      "pred_5y": 178342
+      "pred_1y": 85224,
+      "pred_5y": 178413
     },
     {
       "rank": 49,
       "language": "ASP.NET",
-      "count": 64384,
+      "count": 64393,
       "first_public": 2002,
-      "pred_1y": 79288,
-      "pred_5y": 166002
+      "pred_1y": 79297,
+      "pred_5y": 166005
     },
     {
       "rank": 50,
       "language": "CoffeeScript",
-      "count": 63354,
+      "count": 63348,
       "first_public": 2009,
-      "pred_1y": 78682,
-      "pred_5y": 169174
+      "pred_1y": 78672,
+      "pred_5y": 169136
     },
     {
       "rank": 51,
       "language": "Smarty",
-      "count": 59597,
+      "count": 59594,
       "first_public": 2002,
-      "pred_1y": 73393,
-      "pred_5y": 153660
+      "pred_1y": 73387,
+      "pred_5y": 153633
     },
     {
       "rank": 52,
       "language": "SystemVerilog",
-      "count": 58491,
+      "count": 58576,
       "first_public": 2002,
-      "pred_1y": 72031,
-      "pred_5y": 150808
+      "pred_1y": 72133,
+      "pred_5y": 151009
     },
     {
       "rank": 53,
       "language": "QML",
-      "count": 51986,
+      "count": 52127,
       "first_public": 2010,
-      "pred_1y": 65370,
-      "pred_5y": 146083
+      "pred_1y": 65545,
+      "pred_5y": 146458
     },
     {
       "rank": 54,
       "language": "Fortran",
-      "count": 47423,
+      "count": 47446,
       "first_public": 1957,
-      "pred_1y": 58401,
-      "pred_5y": 122272
+      "pred_1y": 58427,
+      "pred_5y": 122316
     },
     {
       "rank": 55,
       "language": "Apex",
-      "count": 46048,
+      "count": 46064,
       "first_public": 2007,
-      "pred_1y": 56707,
-      "pred_5y": 118726
+      "pred_1y": 56725,
+      "pred_5y": 118753
     },
     {
       "rank": 56,
       "language": "Classic ASP",
-      "count": 45951,
+      "count": 45954,
       "first_public": 1996,
-      "pred_1y": 56588,
-      "pred_5y": 118476
+      "pred_1y": 56590,
+      "pred_5y": 118470
     },
     {
       "rank": 57,
       "language": "Cuda",
       "count": 45310,
       "first_public": 2007,
-      "pred_1y": 55799,
-      "pred_5y": 116824
+      "pred_1y": 55797,
+      "pred_5y": 116809
     },
     {
       "rank": 58,
       "language": "OCaml",
-      "count": 44683,
+      "count": 44695,
       "first_public": 1996,
-      "pred_1y": 55026,
-      "pred_5y": 115207
+      "pred_1y": 55040,
+      "pred_5y": 115224
     },
     {
       "rank": 59,
       "language": "Zig",
-      "count": 43108,
+      "count": 43144,
       "first_public": 2016,
-      "pred_1y": 61119,
-      "pred_5y": 193735
+      "pred_1y": 61165,
+      "pred_5y": 193836
     },
     {
       "rank": 60,
       "language": "Prolog",
-      "count": 41202,
+      "count": 41216,
       "first_public": 1972,
-      "pred_1y": 50740,
-      "pred_5y": 106232
+      "pred_1y": 50755,
+      "pred_5y": 106255
     },
     {
       "rank": 61,
       "language": "Lean",
-      "count": 38122,
+      "count": 39105,
       "first_public": 2013,
-      "pred_1y": 50271,
-      "pred_5y": 129667
+      "pred_1y": 51565,
+      "pred_5y": 132983
     },
     {
       "rank": 62,
       "language": "PLSQL",
-      "count": 37459,
+      "count": 37464,
       "first_public": 1992,
-      "pred_1y": 46130,
-      "pred_5y": 96581
+      "pred_1y": 46135,
+      "pred_5y": 96582
     },
     {
       "rank": 63,
       "language": "F#",
-      "count": 35939,
+      "count": 35951,
       "first_public": 2005,
-      "pred_1y": 44258,
-      "pred_5y": 92662
+      "pred_1y": 44272,
+      "pred_5y": 92682
     },
     {
       "rank": 64,
       "language": "Erlang",
-      "count": 34593,
+      "count": 34598,
       "first_public": 1986,
-      "pred_1y": 42601,
-      "pred_5y": 89192
+      "pred_1y": 42606,
+      "pred_5y": 89194
     },
     {
       "rank": 65,
       "language": "Common Lisp",
-      "count": 33780,
+      "count": 33790,
       "first_public": 1984,
-      "pred_1y": 41600,
-      "pred_5y": 87096
+      "pred_1y": 41611,
+      "pred_5y": 87111
     },
     {
       "rank": 66,
       "language": "XSLT",
-      "count": 33503,
+      "count": 33502,
       "first_public": 1999,
-      "pred_1y": 41258,
-      "pred_5y": 86381
+      "pred_1y": 41256,
+      "pred_5y": 86368
     },
     {
       "rank": 67,
       "language": "Rebol",
       "count": 33125,
       "first_public": 1997,
-      "pred_1y": 40793,
-      "pred_5y": 85407
+      "pred_1y": 40792,
+      "pred_5y": 85396
     },
     {
       "rank": 68,
       "language": "Tcl",
-      "count": 32285,
+      "count": 32292,
       "first_public": 1988,
-      "pred_1y": 39758,
-      "pred_5y": 83241
+      "pred_1y": 39766,
+      "pred_5y": 83249
     },
     {
       "rank": 69,
       "language": "AutoHotkey",
-      "count": 27273,
+      "count": 27256,
       "first_public": 2003,
-      "pred_1y": 33586,
-      "pred_5y": 70318
+      "pred_1y": 33564,
+      "pred_5y": 70266
     },
     {
       "rank": 70,
       "language": "GLSL",
-      "count": 26984,
+      "count": 27009,
       "first_public": 2004,
-      "pred_1y": 33230,
-      "pred_5y": 69573
+      "pred_1y": 33260,
+      "pred_5y": 69629
     },
     {
       "rank": 71,
       "language": "VBA",
-      "count": 26615,
+      "count": 26626,
       "first_public": 1993,
-      "pred_1y": 32776,
-      "pred_5y": 68622
+      "pred_1y": 32789,
+      "pred_5y": 68642
     },
     {
       "rank": 72,
       "language": "Haxe",
-      "count": 26432,
+      "count": 26442,
       "first_public": 2005,
-      "pred_1y": 32551,
-      "pred_5y": 68150
+      "pred_1y": 32562,
+      "pred_5y": 68168
     },
     {
       "rank": 73,
       "language": "ActionScript",
-      "count": 25651,
+      "count": 25655,
       "first_public": 1999,
-      "pred_1y": 31589,
-      "pred_5y": 66136
+      "pred_1y": 31593,
+      "pred_5y": 66139
     },
     {
       "rank": 74,
-      "language": "Racket",
-      "count": 23899,
-      "first_public": 1995,
-      "pred_1y": 29431,
-      "pred_5y": 61619
+      "language": "Luau",
+      "count": 23958,
+      "first_public": 2021,
+      "pred_1y": 44523,
+      "pred_5y": 273341
     },
     {
       "rank": 75,
-      "language": "Luau",
-      "count": 23838,
-      "first_public": 2021,
-      "pred_1y": 44312,
-      "pred_5y": 272198
+      "language": "Racket",
+      "count": 23901,
+      "first_public": 1995,
+      "pred_1y": 29433,
+      "pred_5y": 61617
     },
     {
       "rank": 76,
       "language": "Puppet",
-      "count": 23469,
+      "count": 23468,
       "first_public": 2005,
-      "pred_1y": 28902,
-      "pred_5y": 60511
+      "pred_1y": 28900,
+      "pred_5y": 60501
     },
     {
       "rank": 77,
       "language": "Elm",
-      "count": 22880,
+      "count": 22884,
       "first_public": 2012,
-      "pred_1y": 29636,
+      "pred_1y": 29640,
       "pred_5y": 72482
     },
     {
       "rank": 78,
       "language": "Scheme",
-      "count": 22321,
+      "count": 22322,
       "first_public": 1975,
       "pred_1y": 27488,
-      "pred_5y": 57551
+      "pred_5y": 57546
     },
     {
       "rank": 79,
       "language": "ColdFusion",
-      "count": 21271,
+      "count": 21273,
       "first_public": 1995,
-      "pred_1y": 26195,
-      "pred_5y": 54843
+      "pred_1y": 26197,
+      "pred_5y": 54842
     },
     {
       "rank": 80,
       "language": "OpenSCAD",
-      "count": 20544,
+      "count": 20572,
       "first_public": 2010,
-      "pred_1y": 25833,
-      "pred_5y": 57730
+      "pred_1y": 25868,
+      "pred_5y": 57800
     },
     {
       "rank": 81,
       "language": "Stata",
-      "count": 19966,
+      "count": 19962,
       "first_public": 1985,
-      "pred_1y": 24588,
-      "pred_5y": 51479
+      "pred_1y": 24582,
+      "pred_5y": 51462
     },
     {
       "rank": 82,
       "language": "Visual Basic 6.0",
-      "count": 19898,
+      "count": 19901,
       "first_public": 1998,
-      "pred_1y": 24504,
-      "pred_5y": 51303
+      "pred_1y": 24507,
+      "pred_5y": 51305
     },
     {
       "rank": 83,
       "language": "Yacc",
-      "count": 19241,
+      "count": 19240,
       "first_public": 1975,
-      "pred_1y": 23695,
-      "pred_5y": 49609
+      "pred_1y": 23693,
+      "pred_5y": 49601
     },
     {
       "rank": 84,
       "language": "Game Maker Language",
-      "count": 19170,
+      "count": 19176,
       "first_public": 1999,
-      "pred_1y": 23608,
-      "pred_5y": 49426
+      "pred_1y": 23614,
+      "pred_5y": 49436
     },
     {
       "rank": 85,
       "language": "Bicep",
-      "count": 19035,
+      "count": 19045,
       "first_public": 2020,
-      "pred_1y": 32555,
-      "pred_5y": 165782
+      "pred_1y": 32566,
+      "pred_5y": 165761
     },
     {
       "rank": 86,
       "language": "RobotFramework",
-      "count": 18269,
+      "count": 18266,
       "first_public": 2008,
-      "pred_1y": 22498,
-      "pred_5y": 47103
+      "pred_1y": 22494,
+      "pred_5y": 47090
     },
     {
       "rank": 87,
       "language": "Gherkin",
-      "count": 18069,
+      "count": 18074,
       "first_public": 2008,
-      "pred_1y": 22252,
-      "pred_5y": 46588
+      "pred_1y": 22257,
+      "pred_5y": 46595
     },
     {
       "rank": 88,
       "language": "D",
-      "count": 16727,
+      "count": 16737,
       "first_public": 2001,
-      "pred_1y": 20599,
-      "pred_5y": 43128
+      "pred_1y": 20611,
+      "pred_5y": 43148
     },
     {
       "rank": 89,
       "language": "Typst",
-      "count": 15763,
+      "count": 15789,
       "first_public": 2023,
-      "pred_1y": 38758,
-      "pred_5y": 412011
+      "pred_1y": 38800,
+      "pred_5y": 412060
     },
     {
       "rank": 90,
       "language": "PureBasic",
-      "count": 15518,
+      "count": 15517,
       "first_public": 1998,
-      "pred_1y": 19110,
-      "pred_5y": 40010
+      "pred_1y": 19108,
+      "pred_5y": 40003
     },
     {
       "rank": 91,
       "language": "ABAP",
-      "count": 15345,
+      "count": 15352,
       "first_public": 1983,
-      "pred_1y": 18897,
-      "pred_5y": 39564
+      "pred_1y": 18905,
+      "pred_5y": 39577
     },
     {
       "rank": 92,
       "language": "Smalltalk",
-      "count": 15170,
+      "count": 15172,
       "first_public": 1980,
-      "pred_1y": 18682,
+      "pred_1y": 18684,
       "pred_5y": 39113
     },
     {
       "rank": 93,
       "language": "Nim",
-      "count": 14523,
+      "count": 14532,
       "first_public": 2008,
-      "pred_1y": 17885,
-      "pred_5y": 37445
+      "pred_1y": 17895,
+      "pred_5y": 37464
     },
     {
       "rank": 94,
       "language": "Papyrus",
-      "count": 14267,
+      "count": 14268,
       "first_public": 2011,
       "pred_1y": 18192,
-      "pred_5y": 42427
+      "pred_5y": 42423
     },
     {
       "rank": 95,
       "language": "SAS",
-      "count": 14266,
+      "count": 14257,
       "first_public": 1976,
-      "pred_1y": 17568,
-      "pred_5y": 36782
+      "pred_1y": 17557,
+      "pred_5y": 36755
     },
     {
       "rank": 96,
       "language": "Portugol",
-      "count": 12922,
+      "count": 12920,
       "first_public": null,
-      "pred_1y": 15913,
-      "pred_5y": 33317
+      "pred_1y": 15910,
+      "pred_5y": 33308
     },
     {
       "rank": 97,
       "language": "mcfunction",
-      "count": 12427,
+      "count": 12443,
       "first_public": 2017,
-      "pred_1y": 18218,
-      "pred_5y": 63208
+      "pred_1y": 18239,
+      "pred_5y": 63267
     },
     {
       "rank": 98,
       "language": "DIGITAL Command Language",
-      "count": 12025,
+      "count": 12029,
       "first_public": 1977,
-      "pred_1y": 14809,
-      "pred_5y": 31004
+      "pred_1y": 14813,
+      "pred_5y": 31011
     },
     {
       "rank": 99,
       "language": "VBScript",
-      "count": 11483,
+      "count": 11485,
       "first_public": 1996,
-      "pred_1y": 14141,
-      "pred_5y": 29607
+      "pred_1y": 14143,
+      "pred_5y": 29608
     },
     {
       "rank": 100,
       "language": "G-code",
-      "count": 11273,
+      "count": 11279,
       "first_public": null,
-      "pred_1y": 13883,
-      "pred_5y": 29065
+      "pred_1y": 13889,
+      "pred_5y": 29077
     },
     {
       "rank": 101,
       "language": "SourcePawn",
-      "count": 11256,
+      "count": 11259,
       "first_public": 2004,
-      "pred_1y": 13862,
-      "pred_5y": 29022
+      "pred_1y": 13865,
+      "pred_5y": 29026
     },
     {
       "rank": 102,
       "language": "Crystal",
-      "count": 10968,
+      "count": 10973,
       "first_public": 2014,
-      "pred_1y": 14764,
-      "pred_5y": 40435
+      "pred_1y": 14770,
+      "pred_5y": 40444
     },
     {
       "rank": 103,
       "language": "Nextflow",
-      "count": 10892,
+      "count": 10889,
       "first_public": 2013,
-      "pred_1y": 14363,
-      "pred_5y": 37048
+      "pred_1y": 14359,
+      "pred_5y": 37030
     },
     {
       "rank": 104,
-      "language": "Ada",
-      "count": 10790,
-      "first_public": 1980,
-      "pred_1y": 13288,
-      "pred_5y": 27820
+      "language": "Standard ML",
+      "count": 10794,
+      "first_public": 1984,
+      "pred_1y": 13292,
+      "pred_5y": 27827
     },
     {
       "rank": 105,
-      "language": "Standard ML",
-      "count": 10761,
-      "first_public": 1984,
-      "pred_1y": 13252,
-      "pred_5y": 27745
+      "language": "Ada",
+      "count": 10792,
+      "first_public": 1980,
+      "pred_1y": 13290,
+      "pred_5y": 27822
     },
     {
       "rank": 106,
       "language": "Move",
-      "count": 10445,
+      "count": 10447,
       "first_public": 2019,
       "pred_1y": 16764,
-      "pred_5y": 73328
+      "pred_5y": 73303
     },
     {
       "rank": 107,
       "language": "AMPL",
-      "count": 10436,
+      "count": 10435,
       "first_public": 1985,
-      "pred_1y": 12852,
-      "pred_5y": 26907
+      "pred_1y": 12850,
+      "pred_5y": 26901
     },
     {
       "rank": 108,
       "language": "LLVM",
-      "count": 10390,
+      "count": 10396,
       "first_public": 2003,
-      "pred_1y": 12795,
-      "pred_5y": 26789
+      "pred_1y": 12802,
+      "pred_5y": 26801
     },
     {
       "rank": 109,
       "language": "Ren'Py",
-      "count": 10379,
+      "count": 10377,
       "first_public": 2004,
-      "pred_1y": 12782,
-      "pred_5y": 26760
+      "pred_1y": 12779,
+      "pred_5y": 26752
     },
     {
       "rank": 110,
       "language": "Starlark",
-      "count": 10334,
+      "count": 10377,
       "first_public": 2017,
-      "pred_1y": 15149,
-      "pred_5y": 52562
+      "pred_1y": 15211,
+      "pred_5y": 52762
     },
     {
       "rank": 111,
       "language": "COBOL",
-      "count": 10090,
+      "count": 10102,
       "first_public": 1959,
-      "pred_1y": 12426,
-      "pred_5y": 26015
+      "pred_1y": 12440,
+      "pred_5y": 26043
     },
     {
       "rank": 112,
       "language": "Logos",
-      "count": 10060,
+      "count": 10094,
       "first_public": null,
-      "pred_1y": 12389,
-      "pred_5y": 25938
+      "pred_1y": 12430,
+      "pred_5y": 26022
     },
     {
       "rank": 113,
       "language": "BitBake",
-      "count": 9871,
+      "count": 9874,
       "first_public": 2003,
-      "pred_1y": 12156,
-      "pred_5y": 25451
+      "pred_1y": 12159,
+      "pred_5y": 25455
     },
     {
       "rank": 114,
       "language": "Clarity",
-      "count": 9739,
+      "count": 9738,
       "first_public": null,
-      "pred_1y": 11993,
-      "pred_5y": 25110
+      "pred_1y": 11992,
+      "pred_5y": 25105
     },
     {
       "rank": 115,
       "language": "Max",
-      "count": 9723,
+      "count": 9725,
       "first_public": 1990,
-      "pred_1y": 11974,
-      "pred_5y": 25069
+      "pred_1y": 11976,
+      "pred_5y": 25071
     },
     {
       "rank": 116,
       "language": "Wollok",
-      "count": 9539,
+      "count": 9540,
       "first_public": null,
-      "pred_1y": 11747,
-      "pred_5y": 24595
+      "pred_1y": 11748,
+      "pred_5y": 24594
     },
     {
       "rank": 117,
       "language": "Odin",
-      "count": 9382,
+      "count": 9395,
       "first_public": 2016,
-      "pred_1y": 13302,
-      "pred_5y": 42164
+      "pred_1y": 13319,
+      "pred_5y": 42210
     },
     {
       "rank": 118,
       "language": "Rocq Prover",
-      "count": 9041,
+      "count": 9047,
       "first_public": 1989,
-      "pred_1y": 11134,
-      "pred_5y": 23311
+      "pred_1y": 11141,
+      "pred_5y": 23323
     },
     {
       "rank": 119,
       "language": "Objective-C++",
-      "count": 8960,
+      "count": 8991,
       "first_public": null,
-      "pred_1y": 11034,
-      "pred_5y": 23102
+      "pred_1y": 11072,
+      "pred_5y": 23179
     },
     {
       "rank": 120,
       "language": "LabVIEW",
-      "count": 8670,
+      "count": 8672,
       "first_public": 1986,
-      "pred_1y": 10677,
-      "pred_5y": 22354
+      "pred_1y": 10679,
+      "pred_5y": 22356
     },
     {
       "rank": 121,
       "language": "ASL",
-      "count": 8582,
+      "count": 8587,
       "first_public": null,
-      "pred_1y": 10569,
-      "pred_5y": 22127
+      "pred_1y": 10574,
+      "pred_5y": 22137
     },
     {
       "rank": 122,
       "language": "SWIG",
-      "count": 8229,
+      "count": 8230,
       "first_public": 1996,
-      "pred_1y": 10134,
+      "pred_1y": 10135,
       "pred_5y": 21217
     },
     {
       "rank": 123,
       "language": "MQL5",
-      "count": 8121,
+      "count": 8137,
       "first_public": 2010,
-      "pred_1y": 10212,
-      "pred_5y": 22820
+      "pred_1y": 10232,
+      "pred_5y": 22862
     },
     {
       "rank": 124,
       "language": "Scilab",
-      "count": 7977,
+      "count": 7978,
       "first_public": 1990,
       "pred_1y": 9824,
       "pred_5y": 20567
@@ -1007,106 +1007,106 @@
     {
       "rank": 125,
       "language": "LookML",
-      "count": 7717,
+      "count": 7718,
       "first_public": 2013,
-      "pred_1y": 10176,
-      "pred_5y": 26248
+      "pred_1y": 10177,
+      "pred_5y": 26246
     },
     {
       "rank": 126,
       "language": "SQF",
-      "count": 7337,
+      "count": 7339,
       "first_public": 2001,
-      "pred_1y": 9035,
-      "pred_5y": 18917
+      "pred_1y": 9038,
+      "pred_5y": 18920
     },
     {
       "rank": 127,
-      "language": "SQLPL",
-      "count": 7200,
-      "first_public": 1998,
-      "pred_1y": 8867,
-      "pred_5y": 18564
+      "language": "HLSL",
+      "count": 7214,
+      "first_public": 2002,
+      "pred_1y": 8884,
+      "pred_5y": 18598
     },
     {
       "rank": 128,
-      "language": "HLSL",
-      "count": 7198,
-      "first_public": 2002,
-      "pred_1y": 8864,
+      "language": "SQLPL",
+      "count": 7199,
+      "first_public": 1998,
+      "pred_1y": 8865,
       "pred_5y": 18559
     },
     {
       "rank": 129,
       "language": "FreeMarker",
-      "count": 7162,
+      "count": 7163,
       "first_public": 2003,
-      "pred_1y": 8820,
+      "pred_1y": 8821,
       "pred_5y": 18466
     },
     {
       "rank": 130,
       "language": "AGS Script",
-      "count": 7099,
+      "count": 7104,
       "first_public": 1997,
-      "pred_1y": 8742,
-      "pred_5y": 18303
+      "pred_1y": 8748,
+      "pred_5y": 18314
     },
     {
       "rank": 131,
       "language": "1C Enterprise",
-      "count": 7052,
+      "count": 7058,
       "first_public": null,
-      "pred_1y": 8684,
-      "pred_5y": 18182
+      "pred_1y": 8692,
+      "pred_5y": 18196
     },
     {
       "rank": 132,
       "language": "NSIS",
-      "count": 6976,
+      "count": 6980,
       "first_public": 2000,
-      "pred_1y": 8591,
-      "pred_5y": 17986
+      "pred_1y": 8596,
+      "pred_5y": 17994
     },
     {
       "rank": 133,
       "language": "PureScript",
-      "count": 6839,
+      "count": 6841,
       "first_public": 2013,
-      "pred_1y": 9019,
-      "pred_5y": 23262
+      "pred_1y": 9021,
+      "pred_5y": 23264
     },
     {
       "rank": 134,
       "language": "Just",
-      "count": 6559,
+      "count": 6564,
       "first_public": 2016,
-      "pred_1y": 9299,
-      "pred_5y": 29477
+      "pred_1y": 9306,
+      "pred_5y": 29491
     },
     {
       "rank": 135,
       "language": "AL",
-      "count": 6522,
+      "count": 6523,
       "first_public": 2018,
       "pred_1y": 9956,
-      "pred_5y": 38402
+      "pred_5y": 38391
     },
     {
       "rank": 136,
       "language": "Pawn",
-      "count": 6440,
+      "count": 6441,
       "first_public": 1998,
-      "pred_1y": 7931,
-      "pred_5y": 16604
+      "pred_1y": 7932,
+      "pred_5y": 16605
     },
     {
       "rank": 137,
       "language": "Smali",
-      "count": 6061,
+      "count": 6079,
       "first_public": 2010,
-      "pred_1y": 7621,
-      "pred_5y": 17032
+      "pred_1y": 7644,
+      "pred_5y": 17080
     },
     {
       "rank": 138,
@@ -1114,7 +1114,7 @@
       "count": 6017,
       "first_public": 1999,
       "pred_1y": 7410,
-      "pred_5y": 15514
+      "pred_5y": 15512
     },
     {
       "rank": 139,
@@ -1122,87 +1122,87 @@
       "count": 5871,
       "first_public": 1984,
       "pred_1y": 7230,
-      "pred_5y": 15137
+      "pred_5y": 15135
     },
     {
       "rank": 140,
       "language": "Lex",
-      "count": 5828,
+      "count": 5827,
       "first_public": 1975,
-      "pred_1y": 7177,
-      "pred_5y": 15026
+      "pred_1y": 7176,
+      "pred_5y": 15022
     },
     {
       "rank": 141,
       "language": "AutoIt",
-      "count": 5774,
+      "count": 5779,
       "first_public": 1999,
-      "pred_1y": 7111,
-      "pred_5y": 14887
+      "pred_1y": 7117,
+      "pred_5y": 14898
     },
     {
       "rank": 142,
       "language": "SuperCollider",
-      "count": 5741,
+      "count": 5742,
       "first_public": 1996,
-      "pred_1y": 7070,
-      "pred_5y": 14802
+      "pred_1y": 7071,
+      "pred_5y": 14803
     },
     {
       "rank": 143,
       "language": "CAP CDS",
-      "count": 5656,
+      "count": 5655,
       "first_public": null,
-      "pred_1y": 6965,
-      "pred_5y": 14583
+      "pred_1y": 6964,
+      "pred_5y": 14579
     },
     {
       "rank": 144,
       "language": "Ballerina",
-      "count": 5625,
+      "count": 5627,
       "first_public": 2017,
-      "pred_1y": 8246,
+      "pred_1y": 8248,
       "pred_5y": 28611
     },
     {
       "rank": 145,
       "language": "Gleam",
-      "count": 5592,
+      "count": 5596,
       "first_public": 2019,
-      "pred_1y": 8975,
-      "pred_5y": 39258
+      "pred_1y": 8980,
+      "pred_5y": 39265
     },
     {
       "rank": 146,
       "language": "Cairo",
       "count": 5376,
       "first_public": 2020,
-      "pred_1y": 9194,
-      "pred_5y": 46821
+      "pred_1y": 9193,
+      "pred_5y": 46791
     },
     {
       "rank": 147,
       "language": "GAP",
-      "count": 5312,
+      "count": 5313,
       "first_public": 1986,
-      "pred_1y": 6542,
-      "pred_5y": 13696
+      "pred_1y": 6543,
+      "pred_5y": 13697
     },
     {
       "rank": 148,
       "language": "Io",
-      "count": 5191,
+      "count": 5192,
       "first_public": 2002,
-      "pred_1y": 6393,
-      "pred_5y": 13384
+      "pred_1y": 6394,
+      "pred_5y": 13385
     },
     {
       "rank": 149,
       "language": "Raku",
-      "count": 4773,
+      "count": 4778,
       "first_public": 2005,
-      "pred_1y": 5878,
-      "pred_5y": 12306
+      "pred_1y": 5884,
+      "pred_5y": 12318
     },
     {
       "rank": 150,
@@ -1210,111 +1210,111 @@
       "count": 4740,
       "first_public": 2011,
       "pred_1y": 6044,
-      "pred_5y": 14096
+      "pred_5y": 14093
     },
     {
       "rank": 151,
       "language": "Vala",
-      "count": 4699,
+      "count": 4704,
       "first_public": 2006,
-      "pred_1y": 5787,
-      "pred_5y": 12116
+      "pred_1y": 5793,
+      "pred_5y": 12127
     },
     {
       "rank": 152,
       "language": "xBase",
-      "count": 4693,
+      "count": 4694,
       "first_public": 1979,
-      "pred_1y": 5779,
-      "pred_5y": 12100
+      "pred_1y": 5780,
+      "pred_5y": 12101
     },
     {
       "rank": 153,
       "language": "MoonBit",
-      "count": 4616,
+      "count": 4638,
       "first_public": 2023,
-      "pred_1y": 11350,
-      "pred_5y": 120652
+      "pred_1y": 11398,
+      "pred_5y": 121042
     },
     {
       "rank": 154,
       "language": "AppleScript",
       "count": 4569,
       "first_public": 1993,
-      "pred_1y": 5627,
-      "pred_5y": 11780
+      "pred_1y": 5626,
+      "pred_5y": 11779
     },
     {
       "rank": 155,
       "language": "Motoko",
       "count": 4361,
       "first_public": 2019,
-      "pred_1y": 6999,
-      "pred_5y": 30616
+      "pred_1y": 6998,
+      "pred_5y": 30600
     },
     {
       "rank": 156,
       "language": "Procfile",
-      "count": 4120,
+      "count": 4122,
       "first_public": 2011,
-      "pred_1y": 5253,
-      "pred_5y": 12252
+      "pred_1y": 5256,
+      "pred_5y": 12256
     },
     {
       "rank": 157,
       "language": "QMake",
-      "count": 3964,
+      "count": 3962,
       "first_public": 2000,
-      "pred_1y": 4882,
-      "pred_5y": 10220
+      "pred_1y": 4879,
+      "pred_5y": 10214
     },
     {
       "rank": 158,
       "language": "ReScript",
       "count": 3903,
       "first_public": 2020,
-      "pred_1y": 6675,
-      "pred_5y": 33992
+      "pred_1y": 6674,
+      "pred_5y": 33970
     },
     {
       "rank": 159,
       "language": "Monkey C",
-      "count": 3793,
+      "count": 3814,
       "first_public": 2016,
-      "pred_1y": 5378,
-      "pred_5y": 17046
+      "pred_1y": 5407,
+      "pred_5y": 17135
     },
     {
       "rank": 160,
       "language": "Gnuplot",
-      "count": 3769,
+      "count": 3770,
       "first_public": 1986,
-      "pred_1y": 4641,
-      "pred_5y": 9718
+      "pred_1y": 4643,
+      "pred_5y": 9719
     },
     {
       "rank": 161,
       "language": "CodeQL",
       "count": 3684,
       "first_public": 2019,
-      "pred_1y": 5913,
-      "pred_5y": 25863
+      "pred_1y": 5912,
+      "pred_5y": 25850
     },
     {
       "rank": 162,
       "language": "Open Policy Agent",
       "count": 3680,
       "first_public": 2016,
-      "pred_1y": 5218,
-      "pred_5y": 16539
+      "pred_1y": 5217,
+      "pred_5y": 16533
     },
     {
       "rank": 163,
       "language": "Awk",
-      "count": 3624,
+      "count": 3623,
       "first_public": 1977,
-      "pred_1y": 4463,
-      "pred_5y": 9344
+      "pred_1y": 4462,
+      "pred_5y": 9340
     },
     {
       "rank": 164,
@@ -1322,39 +1322,39 @@
       "count": 3609,
       "first_public": 1966,
       "pred_1y": 4444,
-      "pred_5y": 9305
+      "pred_5y": 9304
     },
     {
       "rank": 165,
       "language": "V",
-      "count": 3561,
+      "count": 3566,
       "first_public": 2019,
-      "pred_1y": 5715,
-      "pred_5y": 25000
+      "pred_1y": 5722,
+      "pred_5y": 25022
     },
     {
       "rank": 166,
       "language": "Agda",
-      "count": 3454,
+      "count": 3466,
       "first_public": 1999,
-      "pred_1y": 4254,
-      "pred_5y": 8906
+      "pred_1y": 4268,
+      "pred_5y": 8935
     },
     {
       "rank": 167,
       "language": "LilyPond",
-      "count": 3369,
+      "count": 3372,
       "first_public": 1996,
-      "pred_1y": 4149,
-      "pred_5y": 8686
+      "pred_1y": 4152,
+      "pred_5y": 8693
     },
     {
       "rank": 168,
       "language": "DM",
-      "count": 3368,
+      "count": 3369,
       "first_public": 1996,
-      "pred_1y": 4148,
-      "pred_5y": 8684
+      "pred_1y": 4149,
+      "pred_5y": 8685
     },
     {
       "rank": 169,
@@ -1362,47 +1362,47 @@
       "count": 3344,
       "first_public": 2014,
       "pred_1y": 4501,
-      "pred_5y": 12328
+      "pred_5y": 12325
     },
     {
       "rank": 170,
       "language": "M4",
-      "count": 3098,
+      "count": 3100,
       "first_public": 1977,
-      "pred_1y": 3815,
-      "pred_5y": 7988
+      "pred_1y": 3817,
+      "pred_5y": 7992
     },
     {
       "rank": 171,
       "language": "YARA",
-      "count": 3038,
+      "count": 3039,
       "first_public": 2008,
-      "pred_1y": 3741,
-      "pred_5y": 7833
+      "pred_1y": 3742,
+      "pred_5y": 7835
     },
     {
       "rank": 172,
       "language": "MAXScript",
-      "count": 3030,
+      "count": 3033,
       "first_public": 1996,
-      "pred_1y": 3731,
-      "pred_5y": 7812
+      "pred_1y": 3735,
+      "pred_5y": 7819
     },
     {
       "rank": 173,
       "language": "DataWeave",
       "count": 2968,
       "first_public": 2015,
-      "pred_1y": 4092,
-      "pred_5y": 11996
+      "pred_1y": 4091,
+      "pred_5y": 11993
     },
     {
       "rank": 174,
       "language": "CLIPS",
-      "count": 2960,
+      "count": 2961,
       "first_public": 1986,
-      "pred_1y": 3645,
-      "pred_5y": 7632
+      "pred_1y": 3646,
+      "pred_5y": 7633
     },
     {
       "rank": 175,
@@ -1410,23 +1410,23 @@
       "count": 2900,
       "first_public": 2005,
       "pred_1y": 3571,
-      "pred_5y": 7477
+      "pred_5y": 7476
     },
     {
       "rank": 176,
       "language": "nesC",
-      "count": 2894,
+      "count": 2893,
       "first_public": 2003,
-      "pred_1y": 3564,
-      "pred_5y": 7462
+      "pred_1y": 3563,
+      "pred_5y": 7458
     },
     {
       "rank": 177,
       "language": "WebAssembly",
-      "count": 2889,
+      "count": 2891,
       "first_public": 2017,
-      "pred_1y": 4235,
-      "pred_5y": 14695
+      "pred_1y": 4238,
+      "pred_5y": 14699
     },
     {
       "rank": 178,
@@ -1439,74 +1439,74 @@
     {
       "rank": 179,
       "language": "Squirrel",
-      "count": 2833,
+      "count": 2837,
       "first_public": 2003,
-      "pred_1y": 3489,
-      "pred_5y": 7304
+      "pred_1y": 3494,
+      "pred_5y": 7314
     },
     {
       "rank": 180,
       "language": "ImageJ Macro",
-      "count": 2830,
+      "count": 2829,
       "first_public": 1997,
-      "pred_1y": 3485,
-      "pred_5y": 7297
+      "pred_1y": 3484,
+      "pred_5y": 7293
     },
     {
       "rank": 181,
       "language": "Inno Setup",
-      "count": 2775,
+      "count": 2777,
       "first_public": 1997,
-      "pred_1y": 3417,
-      "pred_5y": 7155
+      "pred_1y": 3420,
+      "pred_5y": 7159
     },
     {
       "rank": 182,
       "language": "Brainfuck",
-      "count": 2739,
+      "count": 2738,
       "first_public": 1993,
-      "pred_1y": 3373,
-      "pred_5y": 7062
+      "pred_1y": 3372,
+      "pred_5y": 7059
     },
     {
       "rank": 183,
       "language": "Cypher",
-      "count": 2674,
+      "count": 2684,
       "first_public": 2011,
-      "pred_1y": 3410,
-      "pred_5y": 7952
+      "pred_1y": 3422,
+      "pred_5y": 7980
     },
     {
       "rank": 184,
       "language": "Forth",
-      "count": 2549,
+      "count": 2552,
       "first_public": 1970,
-      "pred_1y": 3139,
-      "pred_5y": 6572
+      "pred_1y": 3143,
+      "pred_5y": 6579
     },
     {
       "rank": 185,
+      "language": "RouterOS Script",
+      "count": 2545,
+      "first_public": null,
+      "pred_1y": 3134,
+      "pred_5y": 6561
+    },
+    {
+      "rank": 186,
       "language": "AngelScript",
       "count": 2544,
       "first_public": 2003,
       "pred_1y": 3133,
-      "pred_5y": 6559
-    },
-    {
-      "rank": 186,
-      "language": "RouterOS Script",
-      "count": 2544,
-      "first_public": null,
-      "pred_1y": 3133,
-      "pred_5y": 6559
+      "pred_5y": 6558
     },
     {
       "rank": 187,
       "language": "ANTLR",
-      "count": 2540,
+      "count": 2542,
       "first_public": null,
-      "pred_1y": 3128,
-      "pred_5y": 6549
+      "pred_1y": 3130,
+      "pred_5y": 6553
     },
     {
       "rank": 188,
@@ -1514,79 +1514,79 @@
       "count": 2524,
       "first_public": 2009,
       "pred_1y": 3135,
-      "pred_5y": 6740
+      "pred_5y": 6739
     },
     {
       "rank": 189,
       "language": "ZenScript",
-      "count": 2488,
+      "count": 2493,
       "first_public": 2015,
-      "pred_1y": 3430,
-      "pred_5y": 10056
+      "pred_1y": 3437,
+      "pred_5y": 10073
     },
     {
       "rank": 190,
       "language": "BASIC",
-      "count": 2484,
+      "count": 2478,
       "first_public": 1964,
-      "pred_1y": 3059,
-      "pred_5y": 6405
+      "pred_1y": 3052,
+      "pred_5y": 6388
     },
     {
       "rank": 191,
-      "language": "Nushell",
-      "count": 2256,
-      "first_public": 2019,
-      "pred_1y": 3621,
-      "pred_5y": 15838
+      "language": "ObjectScript",
+      "count": 2257,
+      "first_public": 1997,
+      "pred_1y": 2779,
+      "pred_5y": 5819
     },
     {
       "rank": 192,
+      "language": "Nushell",
+      "count": 2256,
+      "first_public": 2019,
+      "pred_1y": 3620,
+      "pred_5y": 15830
+    },
+    {
+      "rank": 193,
       "language": "LiveScript",
       "count": 2255,
       "first_public": 2011,
       "pred_1y": 2875,
-      "pred_5y": 6706
-    },
-    {
-      "rank": 193,
-      "language": "ObjectScript",
-      "count": 2255,
-      "first_public": 1997,
-      "pred_1y": 2777,
-      "pred_5y": 5814
+      "pred_5y": 6705
     },
     {
       "rank": 194,
       "language": "XQuery",
-      "count": 2231,
+      "count": 2230,
       "first_public": 2007,
-      "pred_1y": 2747,
-      "pred_5y": 5752
+      "pred_1y": 2746,
+      "pred_5y": 5749
     },
     {
       "rank": 195,
       "language": "UnrealScript",
-      "count": 2199,
+      "count": 2200,
       "first_public": 1998,
-      "pred_1y": 2708,
-      "pred_5y": 5670
+      "pred_1y": 2709,
+      "pred_5y": 5672
     },
     {
       "rank": 196,
       "language": "ABAP CDS",
-      "count": 2169,
+      "count": 2170,
       "first_public": 2013,
-      "pred_1y": 2860,
-      "pred_5y": 7378
+      "pred_1y": 2861,
+      "pred_5y": 7379
     },
     {
       "rank": 197,
       "language": "Cython",
-      "count": 2143,
+      "count": 2141,
       "first_public": 2007,
-      "pred_1y": 2639,
-      "pred_5y": 5525
+      "pred_1y": 2637,
+      "pred_5y": 5520
     },
     {
       "rank": 198,
@@ -1594,63 +1594,63 @@
       "count": 2105,
       "first_public": 2016,
       "pred_1y": 2984,
-      "pred_5y": 9460
+      "pred_5y": 9457
     },
     {
       "rank": 199,
       "language": "Modelica",
-      "count": 1865,
+      "count": 1863,
       "first_public": 1997,
-      "pred_1y": 2297,
-      "pred_5y": 4809
+      "pred_1y": 2294,
+      "pred_5y": 4803
     },
     {
       "rank": 200,
       "language": "GCC Machine Description",
-      "count": 1828,
+      "count": 1829,
       "first_public": 1987,
-      "pred_1y": 2251,
-      "pred_5y": 4713
+      "pred_1y": 2252,
+      "pred_5y": 4715
     },
     {
       "rank": 201,
       "language": "WDL",
       "count": 1816,
       "first_public": 2014,
-      "pred_1y": 2445,
-      "pred_5y": 6695
+      "pred_1y": 2444,
+      "pred_5y": 6693
     },
     {
       "rank": 202,
+      "language": "BibTeX Style",
+      "count": 1746,
+      "first_public": 1985,
+      "pred_1y": 2150,
+      "pred_5y": 4501
+    },
+    {
+      "rank": 203,
       "language": "Sage",
       "count": 1746,
       "first_public": 2005,
       "pred_1y": 2150,
-      "pred_5y": 4502
-    },
-    {
-      "rank": 203,
-      "language": "BibTeX Style",
-      "count": 1738,
-      "first_public": 1985,
-      "pred_1y": 2140,
-      "pred_5y": 4481
+      "pred_5y": 4501
     },
     {
       "rank": 204,
-      "language": "PDDL",
-      "count": 1711,
-      "first_public": 1998,
-      "pred_1y": 2107,
-      "pred_5y": 4412
+      "language": "TLA",
+      "count": 1712,
+      "first_public": 1999,
+      "pred_1y": 2108,
+      "pred_5y": 4414
     },
     {
       "rank": 205,
-      "language": "TLA",
-      "count": 1709,
-      "first_public": 1999,
-      "pred_1y": 2105,
-      "pred_5y": 4406
+      "language": "PDDL",
+      "count": 1710,
+      "first_public": 1998,
+      "pred_1y": 2106,
+      "pred_5y": 4408
     },
     {
       "rank": 206,
@@ -1663,26 +1663,26 @@
     {
       "rank": 207,
       "language": "Brightscript",
-      "count": 1635,
+      "count": 1634,
       "first_public": 2008,
-      "pred_1y": 2013,
-      "pred_5y": 4216
+      "pred_1y": 2012,
+      "pred_5y": 4212
     },
     {
       "rank": 208,
       "language": "Mojo",
-      "count": 1623,
+      "count": 1624,
       "first_public": 2023,
       "pred_1y": 3991,
-      "pred_5y": 42422
+      "pred_5y": 42383
     },
     {
       "rank": 209,
       "language": "Zeek",
-      "count": 1621,
+      "count": 1623,
       "first_public": 1998,
-      "pred_1y": 1996,
-      "pred_5y": 4179
+      "pred_1y": 1999,
+      "pred_5y": 4184
     },
     {
       "rank": 210,
@@ -1690,7 +1690,7 @@
       "count": 1613,
       "first_public": 2013,
       "pred_1y": 2127,
-      "pred_5y": 5486
+      "pred_5y": 5485
     },
     {
       "rank": 211,
@@ -1706,7 +1706,7 @@
       "count": 1585,
       "first_public": null,
       "pred_1y": 1952,
-      "pred_5y": 4087
+      "pred_5y": 4086
     },
     {
       "rank": 213,
@@ -1714,7 +1714,7 @@
       "count": 1570,
       "first_public": 1986,
       "pred_1y": 1933,
-      "pred_5y": 4048
+      "pred_5y": 4047
     },
     {
       "rank": 214,
@@ -1722,15 +1722,15 @@
       "count": 1494,
       "first_public": 2011,
       "pred_1y": 1905,
-      "pred_5y": 4443
+      "pred_5y": 4442
     },
     {
       "rank": 215,
       "language": "Stan",
-      "count": 1486,
+      "count": 1487,
       "first_public": 2012,
-      "pred_1y": 1925,
-      "pred_5y": 4708
+      "pred_1y": 1926,
+      "pred_5y": 4710
     },
     {
       "rank": 216,
@@ -1745,40 +1745,40 @@
       "language": "GAMS",
       "count": 1471,
       "first_public": 1976,
-      "pred_1y": 1812,
-      "pred_5y": 3793
+      "pred_1y": 1811,
+      "pred_5y": 3792
     },
     {
       "rank": 218,
       "language": "FreeBASIC",
-      "count": 1433,
+      "count": 1434,
       "first_public": 2004,
-      "pred_1y": 1765,
-      "pred_5y": 3695
+      "pred_1y": 1766,
+      "pred_5y": 3697
     },
     {
       "rank": 219,
       "language": "Cadence",
       "count": 1418,
       "first_public": 2019,
-      "pred_1y": 2276,
-      "pred_5y": 9955
+      "pred_1y": 2275,
+      "pred_5y": 9950
     },
     {
       "rank": 220,
+      "language": "SMT",
+      "count": 1401,
+      "first_public": 2004,
+      "pred_1y": 1725,
+      "pred_5y": 3612
+    },
+    {
+      "rank": 221,
       "language": "Alloy",
       "count": 1398,
       "first_public": 2002,
       "pred_1y": 1722,
       "pred_5y": 3604
-    },
-    {
-      "rank": 221,
-      "language": "SMT",
-      "count": 1397,
-      "first_public": 2004,
-      "pred_1y": 1720,
-      "pred_5y": 3602
     },
     {
       "rank": 222,
@@ -1791,26 +1791,26 @@
     {
       "rank": 223,
       "language": "P4",
-      "count": 1363,
+      "count": 1364,
       "first_public": 2014,
-      "pred_1y": 1835,
-      "pred_5y": 5025
+      "pred_1y": 1836,
+      "pred_5y": 5027
     },
     {
       "rank": 224,
       "language": "GDShader",
-      "count": 1334,
+      "count": 1332,
       "first_public": 2018,
-      "pred_1y": 2036,
-      "pred_5y": 7855
+      "pred_1y": 2033,
+      "pred_5y": 7840
     },
     {
       "rank": 225,
       "language": "Linker Script",
-      "count": 1291,
+      "count": 1292,
       "first_public": null,
-      "pred_1y": 1590,
-      "pred_5y": 3329
+      "pred_1y": 1591,
+      "pred_5y": 3331
     },
     {
       "rank": 226,
@@ -1818,23 +1818,23 @@
       "count": 1188,
       "first_public": 2014,
       "pred_1y": 1599,
-      "pred_5y": 4380
+      "pred_5y": 4379
     },
     {
       "rank": 227,
       "language": "Eiffel",
       "count": 1173,
       "first_public": 1986,
-      "pred_1y": 1445,
+      "pred_1y": 1444,
       "pred_5y": 3024
     },
     {
       "rank": 228,
       "language": "RenderScript",
-      "count": 1166,
+      "count": 1168,
       "first_public": 2011,
-      "pred_1y": 1487,
-      "pred_5y": 3467
+      "pred_1y": 1489,
+      "pred_5y": 3473
     },
     {
       "rank": 229,
@@ -1850,7 +1850,7 @@
       "count": 1125,
       "first_public": 1991,
       "pred_1y": 1385,
-      "pred_5y": 2901
+      "pred_5y": 2900
     },
     {
       "rank": 231,
@@ -1866,15 +1866,15 @@
       "count": 1080,
       "first_public": 1991,
       "pred_1y": 1330,
-      "pred_5y": 2785
+      "pred_5y": 2784
     },
     {
       "rank": 233,
       "language": "LSL",
-      "count": 1060,
+      "count": 1061,
       "first_public": 2003,
-      "pred_1y": 1305,
-      "pred_5y": 2733
+      "pred_1y": 1307,
+      "pred_5y": 2735
     },
     {
       "rank": 234,
@@ -1882,7 +1882,7 @@
       "count": 1033,
       "first_public": 2019,
       "pred_1y": 1658,
-      "pred_5y": 7252
+      "pred_5y": 7248
     },
     {
       "rank": 235,
@@ -1890,23 +1890,23 @@
       "count": 1021,
       "first_public": 2017,
       "pred_1y": 1497,
-      "pred_5y": 5193
+      "pred_5y": 5191
     },
     {
       "rank": 236,
       "language": "Lasso",
-      "count": 1008,
+      "count": 1010,
       "first_public": 1996,
-      "pred_1y": 1241,
-      "pred_5y": 2599
+      "pred_1y": 1244,
+      "pred_5y": 2604
     },
     {
       "rank": 237,
       "language": "Limbo",
-      "count": 1004,
+      "count": 1005,
       "first_public": 1996,
-      "pred_1y": 1236,
-      "pred_5y": 2589
+      "pred_1y": 1238,
+      "pred_5y": 2591
     },
     {
       "rank": 238,
@@ -1922,18 +1922,26 @@
       "count": 987,
       "first_public": null,
       "pred_1y": 1215,
-      "pred_5y": 2545
+      "pred_5y": 2544
     },
     {
       "rank": 240,
-      "language": "Circom",
-      "count": 940,
-      "first_public": 2020,
-      "pred_1y": 1608,
-      "pred_5y": 8187
+      "language": "ArkTS",
+      "count": 956,
+      "first_public": 2021,
+      "pred_1y": 1777,
+      "pred_5y": 10907
     },
     {
       "rank": 241,
+      "language": "Circom",
+      "count": 940,
+      "first_public": 2020,
+      "pred_1y": 1607,
+      "pred_5y": 8181
+    },
+    {
+      "rank": 242,
       "language": "QuickBASIC",
       "count": 938,
       "first_public": 1985,
@@ -1941,31 +1949,31 @@
       "pred_5y": 2418
     },
     {
-      "rank": 242,
-      "language": "OpenQASM",
-      "count": 930,
-      "first_public": 2017,
-      "pred_1y": 1363,
-      "pred_5y": 4730
-    },
-    {
       "rank": 243,
-      "language": "GDB",
-      "count": 925,
-      "first_public": 1986,
-      "pred_1y": 1139,
-      "pred_5y": 2385
+      "language": "OpenQASM",
+      "count": 931,
+      "first_public": 2017,
+      "pred_1y": 1365,
+      "pred_5y": 4734
     },
     {
       "rank": 244,
       "language": "RPGLE",
-      "count": 925,
+      "count": 927,
       "first_public": 1994,
-      "pred_1y": 1139,
-      "pred_5y": 2385
+      "pred_1y": 1142,
+      "pred_5y": 2390
     },
     {
       "rank": 245,
+      "language": "GDB",
+      "count": 924,
+      "first_public": 1986,
+      "pred_1y": 1138,
+      "pred_5y": 2382
+    },
+    {
+      "rank": 246,
       "language": "Xojo",
       "count": 923,
       "first_public": 2013,
@@ -1973,15 +1981,15 @@
       "pred_5y": 3139
     },
     {
-      "rank": 246,
+      "rank": 247,
       "language": "MoonScript",
       "count": 891,
       "first_public": 2011,
       "pred_1y": 1136,
-      "pred_5y": 2650
+      "pred_5y": 2649
     },
     {
-      "rank": 247,
+      "rank": 248,
       "language": "NCL",
       "count": 891,
       "first_public": null,
@@ -1989,20 +1997,12 @@
       "pred_5y": 2297
     },
     {
-      "rank": 248,
+      "rank": 249,
       "language": "Rascal",
       "count": 878,
       "first_public": 2009,
       "pred_1y": 1090,
-      "pred_5y": 2345
-    },
-    {
-      "rank": 249,
-      "language": "DTrace",
-      "count": 868,
-      "first_public": 2005,
-      "pred_1y": 1069,
-      "pred_5y": 2238
+      "pred_5y": 2344
     },
     {
       "rank": 250,
@@ -2014,6 +2014,14 @@
     },
     {
       "rank": 251,
+      "language": "DTrace",
+      "count": 858,
+      "first_public": 2005,
+      "pred_1y": 1057,
+      "pred_5y": 2212
+    },
+    {
+      "rank": 252,
       "language": "ChucK",
       "count": 841,
       "first_public": 2003,
@@ -2021,7 +2029,7 @@
       "pred_5y": 2168
     },
     {
-      "rank": 252,
+      "rank": 253,
       "language": "Dafny",
       "count": 833,
       "first_public": 2009,
@@ -2029,36 +2037,28 @@
       "pred_5y": 2224
     },
     {
-      "rank": 253,
-      "language": "Cangjie",
-      "count": 825,
-      "first_public": 2024,
-      "pred_1y": 2638,
-      "pred_5y": 42970
-    },
-    {
       "rank": 254,
       "language": "NewLisp",
-      "count": 825,
+      "count": 826,
       "first_public": 1991,
-      "pred_1y": 1016,
-      "pred_5y": 2127
+      "pred_1y": 1017,
+      "pred_5y": 2129
     },
     {
       "rank": 255,
+      "language": "Cangjie",
+      "count": 825,
+      "first_public": 2024,
+      "pred_1y": 2636,
+      "pred_5y": 42871
+    },
+    {
+      "rank": 256,
       "language": "VCL",
       "count": 812,
       "first_public": 2006,
       "pred_1y": 1000,
-      "pred_5y": 2094
-    },
-    {
-      "rank": 256,
-      "language": "GAML",
-      "count": 804,
-      "first_public": null,
-      "pred_1y": 990,
-      "pred_5y": 2073
+      "pred_5y": 2093
     },
     {
       "rank": 257,
@@ -2070,22 +2070,30 @@
     },
     {
       "rank": 258,
-      "language": "RPC",
-      "count": 793,
+      "language": "GAML",
+      "count": 802,
       "first_public": null,
-      "pred_1y": 977,
-      "pred_5y": 2045
+      "pred_1y": 988,
+      "pred_5y": 2068
     },
     {
       "rank": 259,
-      "language": "Jai",
-      "count": 780,
+      "language": "RPC",
+      "count": 794,
       "first_public": null,
-      "pred_1y": 961,
-      "pred_5y": 2011
+      "pred_1y": 978,
+      "pred_5y": 2047
     },
     {
       "rank": 260,
+      "language": "Jai",
+      "count": 781,
+      "first_public": null,
+      "pred_1y": 962,
+      "pred_5y": 2013
+    },
+    {
+      "rank": 261,
       "language": "Gosu",
       "count": 775,
       "first_public": null,
@@ -2093,7 +2101,7 @@
       "pred_5y": 1998
     },
     {
-      "rank": 261,
+      "rank": 262,
       "language": "Slash",
       "count": 758,
       "first_public": null,
@@ -2101,52 +2109,44 @@
       "pred_5y": 1954
     },
     {
-      "rank": 262,
-      "language": "HolyC",
-      "count": 752,
-      "first_public": null,
-      "pred_1y": 926,
-      "pred_5y": 1939
-    },
-    {
       "rank": 263,
-      "language": "Fluent",
-      "count": 730,
+      "language": "HolyC",
+      "count": 753,
       "first_public": null,
-      "pred_1y": 899,
-      "pred_5y": 1882
+      "pred_1y": 927,
+      "pred_5y": 1941
     },
     {
       "rank": 264,
       "language": "Pony",
-      "count": 727,
+      "count": 730,
       "first_public": 2014,
-      "pred_1y": 979,
-      "pred_5y": 2680
+      "pred_1y": 983,
+      "pred_5y": 2691
     },
     {
       "rank": 265,
-      "language": "Bluespec",
-      "count": 722,
+      "language": "Fluent",
+      "count": 729,
       "first_public": null,
-      "pred_1y": 889,
-      "pred_5y": 1862
+      "pred_1y": 898,
+      "pred_5y": 1879
     },
     {
       "rank": 266,
-      "language": "Promela",
-      "count": 722,
-      "first_public": 1991,
-      "pred_1y": 889,
-      "pred_5y": 1862
+      "language": "Bluespec",
+      "count": 725,
+      "first_public": null,
+      "pred_1y": 893,
+      "pred_5y": 1869
     },
     {
       "rank": 267,
-      "language": "ArkTS",
-      "count": 715,
-      "first_public": 2021,
-      "pred_1y": 1329,
-      "pred_5y": 8164
+      "language": "Promela",
+      "count": 723,
+      "first_public": 1991,
+      "pred_1y": 890,
+      "pred_5y": 1864
     },
     {
       "rank": 268,
@@ -2162,7 +2162,7 @@
       "count": 701,
       "first_public": 2017,
       "pred_1y": 1028,
-      "pred_5y": 3566
+      "pred_5y": 3564
     },
     {
       "rank": 270,
@@ -2175,42 +2175,42 @@
     {
       "rank": 271,
       "language": "Pkl",
-      "count": 689,
+      "count": 690,
       "first_public": 2024,
-      "pred_1y": 2204,
-      "pred_5y": 35886
+      "pred_1y": 2205,
+      "pred_5y": 35856
     },
     {
       "rank": 272,
       "language": "Janet",
-      "count": 682,
+      "count": 684,
       "first_public": 2017,
-      "pred_1y": 1000,
-      "pred_5y": 3469
+      "pred_1y": 1003,
+      "pred_5y": 3478
     },
     {
       "rank": 273,
-      "language": "MLIR",
-      "count": 678,
-      "first_public": 2019,
-      "pred_1y": 1088,
-      "pred_5y": 4760
+      "language": "Metal",
+      "count": 680,
+      "first_public": 2014,
+      "pred_1y": 915,
+      "pred_5y": 2506
     },
     {
       "rank": 274,
-      "language": "Metal",
-      "count": 674,
-      "first_public": 2014,
-      "pred_1y": 907,
-      "pred_5y": 2485
+      "language": "MLIR",
+      "count": 677,
+      "first_public": 2019,
+      "pred_1y": 1086,
+      "pred_5y": 4750
     },
     {
       "rank": 275,
       "language": "APL",
-      "count": 651,
+      "count": 652,
       "first_public": 1964,
-      "pred_1y": 802,
-      "pred_5y": 1678
+      "pred_1y": 803,
+      "pred_5y": 1681
     },
     {
       "rank": 276,
@@ -2226,39 +2226,39 @@
       "count": 646,
       "first_public": 1993,
       "pred_1y": 796,
-      "pred_5y": 1666
+      "pred_5y": 1665
     },
     {
       "rank": 278,
       "language": "Gno",
-      "count": 637,
+      "count": 636,
       "first_public": 2022,
-      "pred_1y": 1327,
-      "pred_5y": 10337
+      "pred_1y": 1325,
+      "pred_5y": 10310
     },
     {
       "rank": 279,
       "language": "KCL",
-      "count": 634,
+      "count": 636,
       "first_public": null,
-      "pred_1y": 781,
-      "pred_5y": 1635
+      "pred_1y": 783,
+      "pred_5y": 1640
     },
     {
       "rank": 280,
       "language": "Vyper",
-      "count": 632,
+      "count": 633,
       "first_public": 2017,
-      "pred_1y": 926,
-      "pred_5y": 3215
+      "pred_1y": 928,
+      "pred_5y": 3218
     },
     {
       "rank": 281,
       "language": "Noir",
-      "count": 630,
+      "count": 631,
       "first_public": 2022,
-      "pred_1y": 1313,
-      "pred_5y": 10224
+      "pred_1y": 1314,
+      "pred_5y": 10229
     },
     {
       "rank": 282,
@@ -2279,18 +2279,18 @@
     {
       "rank": 284,
       "language": "Ink",
-      "count": 614,
+      "count": 615,
       "first_public": 2016,
-      "pred_1y": 871,
-      "pred_5y": 2759
+      "pred_1y": 872,
+      "pred_5y": 2763
     },
     {
       "rank": 285,
       "language": "hoon",
-      "count": 602,
+      "count": 603,
       "first_public": 2013,
-      "pred_1y": 794,
-      "pred_5y": 2048
+      "pred_1y": 795,
+      "pred_5y": 2051
     },
     {
       "rank": 286,
@@ -2303,10 +2303,10 @@
     {
       "rank": 287,
       "language": "F*",
-      "count": 595,
+      "count": 594,
       "first_public": null,
-      "pred_1y": 733,
-      "pred_5y": 1534
+      "pred_1y": 731,
+      "pred_5y": 1531
     },
     {
       "rank": 288,
@@ -2319,10 +2319,10 @@
     {
       "rank": 289,
       "language": "Inform 7",
-      "count": 582,
+      "count": 583,
       "first_public": 2006,
-      "pred_1y": 717,
-      "pred_5y": 1501
+      "pred_1y": 718,
+      "pred_5y": 1503
     },
     {
       "rank": 290,
@@ -2334,43 +2334,43 @@
     },
     {
       "rank": 291,
+      "language": "Power Query",
+      "count": 569,
+      "first_public": 2013,
+      "pred_1y": 750,
+      "pred_5y": 1935
+    },
+    {
+      "rank": 292,
       "language": "WGSL",
       "count": 568,
       "first_public": 2020,
       "pred_1y": 971,
-      "pred_5y": 4947
-    },
-    {
-      "rank": 292,
-      "language": "Csound Document",
-      "count": 565,
-      "first_public": 1985,
-      "pred_1y": 696,
-      "pred_5y": 1457
+      "pred_5y": 4944
     },
     {
       "rank": 293,
-      "language": "IGOR Pro",
-      "count": 565,
-      "first_public": 1989,
-      "pred_1y": 696,
-      "pred_5y": 1457
+      "language": "Csound Document",
+      "count": 566,
+      "first_public": 1985,
+      "pred_1y": 697,
+      "pred_5y": 1459
     },
     {
       "rank": 294,
-      "language": "Power Query",
-      "count": 563,
-      "first_public": 2013,
-      "pred_1y": 742,
-      "pred_5y": 1915
+      "language": "IGOR Pro",
+      "count": 566,
+      "first_public": 1989,
+      "pred_1y": 697,
+      "pred_5y": 1459
     },
     {
       "rank": 295,
       "language": "Answer Set Programming",
-      "count": 561,
+      "count": 562,
       "first_public": null,
-      "pred_1y": 691,
-      "pred_5y": 1446
+      "pred_1y": 692,
+      "pred_5y": 1449
     },
     {
       "rank": 296,
@@ -2391,10 +2391,10 @@
     {
       "rank": 298,
       "language": "Fennel",
-      "count": 560,
+      "count": 559,
       "first_public": 2016,
-      "pred_1y": 794,
-      "pred_5y": 2517
+      "pred_1y": 792,
+      "pred_5y": 2511
     },
     {
       "rank": 299,
@@ -2402,31 +2402,31 @@
       "count": 551,
       "first_public": 2019,
       "pred_1y": 884,
-      "pred_5y": 3868
+      "pred_5y": 3866
     },
     {
       "rank": 300,
       "language": "REXX",
-      "count": 550,
+      "count": 549,
       "first_public": 1979,
-      "pred_1y": 677,
-      "pred_5y": 1418
+      "pred_1y": 676,
+      "pred_5y": 1415
     },
     {
       "rank": 301,
+      "language": "LOLCODE",
+      "count": 544,
+      "first_public": 2007,
+      "pred_1y": 670,
+      "pred_5y": 1402
+    },
+    {
+      "rank": 302,
       "language": "E",
       "count": 543,
       "first_public": null,
       "pred_1y": 669,
       "pred_5y": 1400
-    },
-    {
-      "rank": 302,
-      "language": "LOLCODE",
-      "count": 542,
-      "first_public": 2007,
-      "pred_1y": 667,
-      "pred_5y": 1397
     },
     {
       "rank": 303,
@@ -2447,10 +2447,10 @@
     {
       "rank": 305,
       "language": "KerboScript",
-      "count": 524,
+      "count": 526,
       "first_public": null,
-      "pred_1y": 645,
-      "pred_5y": 1351
+      "pred_1y": 648,
+      "pred_5y": 1356
     },
     {
       "rank": 306,
@@ -2466,15 +2466,15 @@
       "count": 518,
       "first_public": 2002,
       "pred_1y": 638,
-      "pred_5y": 1336
+      "pred_5y": 1335
     },
     {
       "rank": 308,
       "language": "Linear Programming",
-      "count": 508,
+      "count": 509,
       "first_public": null,
-      "pred_1y": 626,
-      "pred_5y": 1310
+      "pred_1y": 627,
+      "pred_5y": 1312
     },
     {
       "rank": 309,
@@ -2482,7 +2482,7 @@
       "count": 492,
       "first_public": null,
       "pred_1y": 606,
-      "pred_5y": 1269
+      "pred_5y": 1268
     },
     {
       "rank": 310,
@@ -2502,19 +2502,19 @@
     },
     {
       "rank": 312,
+      "language": "Roc",
+      "count": 466,
+      "first_public": 2020,
+      "pred_1y": 797,
+      "pred_5y": 4056
+    },
+    {
+      "rank": 313,
       "language": "Pyret",
       "count": 464,
       "first_public": 2013,
       "pred_1y": 612,
       "pred_5y": 1578
-    },
-    {
-      "rank": 313,
-      "language": "Roc",
-      "count": 464,
-      "first_public": 2020,
-      "pred_1y": 794,
-      "pred_5y": 4041
     },
     {
       "rank": 314,
@@ -2526,19 +2526,19 @@
     },
     {
       "rank": 315,
-      "language": "NASL",
-      "count": 426,
-      "first_public": 1998,
-      "pred_1y": 525,
-      "pred_5y": 1098
+      "language": "Witcher Script",
+      "count": 427,
+      "first_public": null,
+      "pred_1y": 526,
+      "pred_5y": 1101
     },
     {
       "rank": 316,
-      "language": "Witcher Script",
-      "count": 424,
-      "first_public": null,
-      "pred_1y": 522,
-      "pred_5y": 1093
+      "language": "NASL",
+      "count": 425,
+      "first_public": 1998,
+      "pred_1y": 523,
+      "pred_5y": 1096
     },
     {
       "rank": 317,
@@ -2551,18 +2551,18 @@
     {
       "rank": 318,
       "language": "Euphoria",
-      "count": 394,
+      "count": 396,
       "first_public": 1993,
-      "pred_1y": 485,
-      "pred_5y": 1016
+      "pred_1y": 488,
+      "pred_5y": 1021
     },
     {
       "rank": 319,
       "language": "ECL",
-      "count": 391,
+      "count": 392,
       "first_public": 2011,
-      "pred_1y": 499,
-      "pred_5y": 1163
+      "pred_1y": 500,
+      "pred_5y": 1166
     },
     {
       "rank": 320,
@@ -2570,7 +2570,7 @@
       "count": 390,
       "first_public": null,
       "pred_1y": 480,
-      "pred_5y": 1006
+      "pred_5y": 1005
     },
     {
       "rank": 321,
@@ -2578,15 +2578,15 @@
       "count": 390,
       "first_public": 2017,
       "pred_1y": 572,
-      "pred_5y": 1984
+      "pred_5y": 1983
     },
     {
       "rank": 322,
       "language": "Nasal",
-      "count": 388,
+      "count": 389,
       "first_public": null,
-      "pred_1y": 478,
-      "pred_5y": 1000
+      "pred_1y": 479,
+      "pred_5y": 1003
     },
     {
       "rank": 323,
@@ -2599,10 +2599,10 @@
     {
       "rank": 324,
       "language": "XC",
-      "count": 380,
+      "count": 381,
       "first_public": 2005,
-      "pred_1y": 468,
-      "pred_5y": 980
+      "pred_1y": 469,
+      "pred_5y": 982
     },
     {
       "rank": 325,
@@ -2626,7 +2626,7 @@
       "count": 364,
       "first_public": null,
       "pred_1y": 448,
-      "pred_5y": 939
+      "pred_5y": 938
     },
     {
       "rank": 328,
@@ -2650,7 +2650,7 @@
       "count": 351,
       "first_public": 2019,
       "pred_1y": 563,
-      "pred_5y": 2464
+      "pred_5y": 2463
     },
     {
       "rank": 331,
@@ -2663,10 +2663,10 @@
     {
       "rank": 332,
       "language": "Berry",
-      "count": 343,
+      "count": 348,
       "first_public": null,
-      "pred_1y": 422,
-      "pred_5y": 884
+      "pred_1y": 429,
+      "pred_5y": 897
     },
     {
       "rank": 333,
@@ -2742,19 +2742,19 @@
     },
     {
       "rank": 342,
+      "language": "CQL",
+      "count": 296,
+      "first_public": 2011,
+      "pred_1y": 377,
+      "pred_5y": 880
+    },
+    {
+      "rank": 343,
       "language": "BlitzMax",
       "count": 295,
       "first_public": 2004,
       "pred_1y": 363,
       "pred_5y": 761
-    },
-    {
-      "rank": 343,
-      "language": "CQL",
-      "count": 294,
-      "first_public": 2011,
-      "pred_1y": 375,
-      "pred_5y": 874
     },
     {
       "rank": 344,
@@ -2769,7 +2769,7 @@
       "language": "FLUX",
       "count": 283,
       "first_public": null,
-      "pred_1y": 349,
+      "pred_1y": 348,
       "pred_5y": 730
     },
     {
@@ -2790,27 +2790,27 @@
     },
     {
       "rank": 348,
+      "language": "Aiken",
+      "count": 274,
+      "first_public": 2022,
+      "pred_1y": 571,
+      "pred_5y": 4442
+    },
+    {
+      "rank": 349,
+      "language": "HIP",
+      "count": 274,
+      "first_public": 2016,
+      "pred_1y": 388,
+      "pred_5y": 1231
+    },
+    {
+      "rank": 350,
       "language": "eC",
       "count": 274,
       "first_public": 2005,
       "pred_1y": 337,
       "pred_5y": 706
-    },
-    {
-      "rank": 349,
-      "language": "Aiken",
-      "count": 273,
-      "first_public": 2022,
-      "pred_1y": 569,
-      "pred_5y": 4430
-    },
-    {
-      "rank": 350,
-      "language": "HIP",
-      "count": 270,
-      "first_public": 2016,
-      "pred_1y": 383,
-      "pred_5y": 1213
     },
     {
       "rank": 351,
@@ -2822,54 +2822,62 @@
     },
     {
       "rank": 352,
-      "language": "ATS",
-      "count": 251,
+      "language": "DAX",
+      "count": 253,
       "first_public": null,
-      "pred_1y": 309,
-      "pred_5y": 647
+      "pred_1y": 312,
+      "pred_5y": 652
     },
     {
       "rank": 353,
-      "language": "Sway",
-      "count": 249,
-      "first_public": 2021,
-      "pred_1y": 463,
-      "pred_5y": 2843
+      "language": "Toit",
+      "count": 253,
+      "first_public": 2020,
+      "pred_1y": 433,
+      "pred_5y": 2202
     },
     {
       "rank": 354,
-      "language": "Toit",
-      "count": 249,
-      "first_public": 2020,
-      "pred_1y": 426,
-      "pred_5y": 2169
+      "language": "ATS",
+      "count": 252,
+      "first_public": null,
+      "pred_1y": 310,
+      "pred_5y": 650
     },
     {
       "rank": 355,
       "language": "QuakeC",
-      "count": 248,
+      "count": 250,
       "first_public": 1996,
-      "pred_1y": 305,
-      "pred_5y": 639
+      "pred_1y": 308,
+      "pred_5y": 645
     },
     {
       "rank": 356,
-      "language": "IL Assembly",
-      "count": 242,
-      "first_public": 2002,
-      "pred_1y": 298,
-      "pred_5y": 624
+      "language": "Sway",
+      "count": 249,
+      "first_public": 2021,
+      "pred_1y": 463,
+      "pred_5y": 2841
     },
     {
       "rank": 357,
       "language": "Frege",
-      "count": 241,
+      "count": 248,
       "first_public": 2011,
-      "pred_1y": 307,
-      "pred_5y": 717
+      "pred_1y": 316,
+      "pred_5y": 737
     },
     {
       "rank": 358,
+      "language": "IL Assembly",
+      "count": 245,
+      "first_public": 2002,
+      "pred_1y": 302,
+      "pred_5y": 632
+    },
+    {
+      "rank": 359,
       "language": "Grammatical Framework",
       "count": 241,
       "first_public": null,
@@ -2877,20 +2885,12 @@
       "pred_5y": 621
     },
     {
-      "rank": 359,
-      "language": "DAX",
-      "count": 240,
-      "first_public": null,
-      "pred_1y": 296,
-      "pred_5y": 619
-    },
-    {
       "rank": 360,
       "language": "TypeSpec",
       "count": 235,
       "first_public": 2023,
-      "pred_1y": 578,
-      "pred_5y": 6142
+      "pred_1y": 577,
+      "pred_5y": 6133
     },
     {
       "rank": 361,
@@ -2919,10 +2919,10 @@
     {
       "rank": 364,
       "language": "Dune",
-      "count": 228,
+      "count": 229,
       "first_public": 2016,
-      "pred_1y": 323,
-      "pred_5y": 1025
+      "pred_1y": 325,
+      "pred_5y": 1029
     },
     {
       "rank": 365,
@@ -2943,10 +2943,10 @@
     {
       "rank": 367,
       "language": "Mathematical Programming System",
-      "count": 219,
+      "count": 222,
       "first_public": null,
-      "pred_1y": 270,
-      "pred_5y": 565
+      "pred_1y": 273,
+      "pred_5y": 572
     },
     {
       "rank": 368,
@@ -2954,7 +2954,7 @@
       "count": 218,
       "first_public": 2020,
       "pred_1y": 373,
-      "pred_5y": 1899
+      "pred_5y": 1897
     },
     {
       "rank": 369,
@@ -2974,6 +2974,14 @@
     },
     {
       "rank": 371,
+      "language": "Slang",
+      "count": 215,
+      "first_public": null,
+      "pred_1y": 265,
+      "pred_5y": 554
+    },
+    {
+      "rank": 372,
       "language": "Imba",
       "count": 214,
       "first_public": null,
@@ -2981,7 +2989,15 @@
       "pred_5y": 552
     },
     {
-      "rank": 372,
+      "rank": 373,
+      "language": "AIDL",
+      "count": 212,
+      "first_public": 2008,
+      "pred_1y": 261,
+      "pred_5y": 547
+    },
+    {
+      "rank": 374,
       "language": "Oberon",
       "count": 212,
       "first_public": 1987,
@@ -2989,7 +3005,7 @@
       "pred_5y": 547
     },
     {
-      "rank": 373,
+      "rank": 375,
       "language": "ZAP",
       "count": 211,
       "first_public": null,
@@ -2997,44 +3013,28 @@
       "pred_5y": 544
     },
     {
-      "rank": 374,
-      "language": "AIDL",
-      "count": 210,
-      "first_public": 2008,
-      "pred_1y": 259,
-      "pred_5y": 541
-    },
-    {
-      "rank": 375,
+      "rank": 376,
       "language": "Kaitai Struct",
       "count": 210,
       "first_public": 2015,
-      "pred_1y": 290,
+      "pred_1y": 289,
       "pred_5y": 849
     },
     {
-      "rank": 376,
-      "language": "Slang",
+      "rank": 377,
+      "language": "ucode",
       "count": 209,
       "first_public": null,
       "pred_1y": 257,
       "pred_5y": 539
     },
     {
-      "rank": 377,
-      "language": "ucode",
-      "count": 205,
-      "first_public": null,
-      "pred_1y": 252,
-      "pred_5y": 529
-    },
-    {
       "rank": 378,
       "language": "B",
-      "count": 204,
+      "count": 205,
       "first_public": 1969,
-      "pred_1y": 251,
-      "pred_5y": 526
+      "pred_1y": 252,
+      "pred_5y": 528
     },
     {
       "rank": 379,
@@ -3050,7 +3050,7 @@
       "count": 198,
       "first_public": null,
       "pred_1y": 244,
-      "pred_5y": 511
+      "pred_5y": 510
     },
     {
       "rank": 381,
@@ -3058,7 +3058,7 @@
       "count": 198,
       "first_public": 1979,
       "pred_1y": 244,
-      "pred_5y": 511
+      "pred_5y": 510
     },
     {
       "rank": 382,
@@ -3130,7 +3130,7 @@
       "count": 179,
       "first_public": null,
       "pred_1y": 220,
-      "pred_5y": 462
+      "pred_5y": 461
     },
     {
       "rank": 391,
@@ -3142,27 +3142,27 @@
     },
     {
       "rank": 392,
+      "language": "OMNeT++ NED",
+      "count": 170,
+      "first_public": 1997,
+      "pred_1y": 209,
+      "pred_5y": 438
+    },
+    {
+      "rank": 393,
+      "language": "Rez",
+      "count": 170,
+      "first_public": 2012,
+      "pred_1y": 220,
+      "pred_5y": 538
+    },
+    {
+      "rank": 394,
       "language": "LigoLANG",
       "count": 169,
       "first_public": 2019,
       "pred_1y": 271,
       "pred_5y": 1186
-    },
-    {
-      "rank": 393,
-      "language": "OMNeT++ NED",
-      "count": 169,
-      "first_public": 1997,
-      "pred_1y": 208,
-      "pred_5y": 436
-    },
-    {
-      "rank": 394,
-      "language": "Rez",
-      "count": 169,
-      "first_public": 2012,
-      "pred_1y": 219,
-      "pred_5y": 535
     },
     {
       "rank": 395,
@@ -3190,6 +3190,14 @@
     },
     {
       "rank": 398,
+      "language": "HLASM",
+      "count": 160,
+      "first_public": null,
+      "pred_1y": 197,
+      "pred_5y": 412
+    },
+    {
+      "rank": 399,
       "language": "PEG.js",
       "count": 152,
       "first_public": 2010,
@@ -3197,20 +3205,12 @@
       "pred_5y": 427
     },
     {
-      "rank": 399,
-      "language": "HLASM",
-      "count": 151,
-      "first_public": null,
-      "pred_1y": 186,
-      "pred_5y": 389
-    },
-    {
       "rank": 400,
       "language": "BQN",
-      "count": 149,
+      "count": 150,
       "first_public": 2020,
-      "pred_1y": 255,
-      "pred_5y": 1298
+      "pred_1y": 256,
+      "pred_5y": 1306
     },
     {
       "rank": 401,
@@ -3306,15 +3306,15 @@
       "count": 136,
       "first_public": 2022,
       "pred_1y": 283,
-      "pred_5y": 2207
+      "pred_5y": 2205
     },
     {
       "rank": 413,
       "language": "Cycript",
-      "count": 128,
+      "count": 129,
       "first_public": 2011,
-      "pred_1y": 163,
-      "pred_5y": 381
+      "pred_1y": 164,
+      "pred_5y": 384
     },
     {
       "rank": 414,
@@ -3322,7 +3322,7 @@
       "count": 128,
       "first_public": 2023,
       "pred_1y": 315,
-      "pred_5y": 3346
+      "pred_5y": 3341
     },
     {
       "rank": 415,
@@ -3338,7 +3338,7 @@
       "count": 124,
       "first_public": 2019,
       "pred_1y": 199,
-      "pred_5y": 871
+      "pred_5y": 870
     },
     {
       "rank": 417,
@@ -3358,6 +3358,14 @@
     },
     {
       "rank": 419,
+      "language": "LiveCode Script",
+      "count": 119,
+      "first_public": null,
+      "pred_1y": 147,
+      "pred_5y": 307
+    },
+    {
+      "rank": 420,
       "language": "TI Program",
       "count": 119,
       "first_public": 1990,
@@ -3365,7 +3373,7 @@
       "pred_5y": 307
     },
     {
-      "rank": 420,
+      "rank": 421,
       "language": "UrWeb",
       "count": 119,
       "first_public": 2008,
@@ -3373,20 +3381,12 @@
       "pred_5y": 307
     },
     {
-      "rank": 421,
-      "language": "LiveCode Script",
-      "count": 118,
-      "first_public": null,
-      "pred_1y": 145,
-      "pred_5y": 304
-    },
-    {
       "rank": 422,
       "language": "Hare",
-      "count": 113,
+      "count": 114,
       "first_public": 2022,
-      "pred_1y": 235,
-      "pred_5y": 1834
+      "pred_1y": 237,
+      "pred_5y": 1848
     },
     {
       "rank": 423,
@@ -3394,10 +3394,18 @@
       "count": 113,
       "first_public": 2021,
       "pred_1y": 210,
-      "pred_5y": 1290
+      "pred_5y": 1289
     },
     {
       "rank": 424,
+      "language": "mupad",
+      "count": 112,
+      "first_public": 1989,
+      "pred_1y": 138,
+      "pred_5y": 289
+    },
+    {
+      "rank": 425,
       "language": "NMODL",
       "count": 111,
       "first_public": null,
@@ -3405,7 +3413,7 @@
       "pred_5y": 286
     },
     {
-      "rank": 425,
+      "rank": 426,
       "language": "Qt Script",
       "count": 111,
       "first_public": 2007,
@@ -3413,7 +3421,7 @@
       "pred_5y": 286
     },
     {
-      "rank": 426,
+      "rank": 427,
       "language": "REALbasic",
       "count": 111,
       "first_public": 1998,
@@ -3421,7 +3429,15 @@
       "pred_5y": 286
     },
     {
-      "rank": 427,
+      "rank": 428,
+      "language": "Wren",
+      "count": 111,
+      "first_public": 2015,
+      "pred_1y": 153,
+      "pred_5y": 449
+    },
+    {
+      "rank": 429,
       "language": "Elvish",
       "count": 109,
       "first_public": null,
@@ -3429,28 +3445,12 @@
       "pred_5y": 281
     },
     {
-      "rank": 428,
-      "language": "Wren",
-      "count": 109,
-      "first_public": 2015,
-      "pred_1y": 150,
-      "pred_5y": 441
-    },
-    {
-      "rank": 429,
-      "language": "mupad",
-      "count": 109,
-      "first_public": 1989,
-      "pred_1y": 134,
-      "pred_5y": 281
-    },
-    {
       "rank": 430,
       "language": "Xonsh",
-      "count": 107,
+      "count": 108,
       "first_public": 2015,
-      "pred_1y": 148,
-      "pred_5y": 432
+      "pred_1y": 149,
+      "pred_5y": 436
     },
     {
       "rank": 431,
@@ -3458,34 +3458,42 @@
       "count": 106,
       "first_public": 2013,
       "pred_1y": 140,
-      "pred_5y": 361
+      "pred_5y": 360
     },
     {
       "rank": 432,
       "language": "Koka",
-      "count": 104,
+      "count": 105,
       "first_public": 2012,
-      "pred_1y": 135,
-      "pred_5y": 329
+      "pred_1y": 136,
+      "pred_5y": 333
     },
     {
       "rank": 433,
       "language": "Befunge",
-      "count": 101,
+      "count": 102,
       "first_public": 1993,
-      "pred_1y": 124,
-      "pred_5y": 260
+      "pred_1y": 126,
+      "pred_5y": 263
     },
     {
       "rank": 434,
       "language": "Talon",
-      "count": 101,
+      "count": 100,
       "first_public": null,
-      "pred_1y": 124,
-      "pred_5y": 260
+      "pred_1y": 123,
+      "pred_5y": 258
     },
     {
       "rank": 435,
+      "language": "Bend",
+      "count": 98,
+      "first_public": 2024,
+      "pred_1y": 313,
+      "pred_5y": 5093
+    },
+    {
+      "rank": 436,
       "language": "Pact",
       "count": 98,
       "first_public": 2017,
@@ -3493,20 +3501,12 @@
       "pred_5y": 498
     },
     {
-      "rank": 436,
+      "rank": 437,
       "language": "Zephir",
       "count": 98,
       "first_public": 2013,
       "pred_1y": 129,
       "pred_5y": 333
-    },
-    {
-      "rank": 437,
-      "language": "Bend",
-      "count": 96,
-      "first_public": 2024,
-      "pred_1y": 307,
-      "pred_5y": 5000
     },
     {
       "rank": 438,
@@ -3518,17 +3518,17 @@
     },
     {
       "rank": 439,
-      "language": "Csound Score",
-      "count": 93,
-      "first_public": 1985,
-      "pred_1y": 115,
-      "pred_5y": 240
+      "language": "LFE",
+      "count": 94,
+      "first_public": 2008,
+      "pred_1y": 116,
+      "pred_5y": 242
     },
     {
       "rank": 440,
-      "language": "LFE",
+      "language": "Csound Score",
       "count": 93,
-      "first_public": 2008,
+      "first_public": 1985,
       "pred_1y": 115,
       "pred_5y": 240
     },
@@ -3574,6 +3574,14 @@
     },
     {
       "rank": 446,
+      "language": "Rhai",
+      "count": 86,
+      "first_public": 2019,
+      "pred_1y": 138,
+      "pred_5y": 603
+    },
+    {
+      "rank": 447,
       "language": "Nearley",
       "count": 85,
       "first_public": 2014,
@@ -3581,20 +3589,12 @@
       "pred_5y": 313
     },
     {
-      "rank": 447,
-      "language": "Rhai",
-      "count": 85,
-      "first_public": 2019,
-      "pred_1y": 136,
-      "pred_5y": 597
-    },
-    {
       "rank": 448,
       "language": "Verse",
-      "count": 84,
+      "count": 85,
       "first_public": 2023,
-      "pred_1y": 207,
-      "pred_5y": 2196
+      "pred_1y": 209,
+      "pred_5y": 2218
     },
     {
       "rank": 449,
@@ -3650,7 +3650,7 @@
       "count": 74,
       "first_public": 2021,
       "pred_1y": 138,
-      "pred_5y": 845
+      "pred_5y": 844
     },
     {
       "rank": 456,
@@ -3694,19 +3694,19 @@
     },
     {
       "rank": 461,
+      "language": "Vim9 Script",
+      "count": 68,
+      "first_public": null,
+      "pred_1y": 84,
+      "pred_5y": 175
+    },
+    {
+      "rank": 462,
       "language": "Pan",
       "count": 67,
       "first_public": null,
       "pred_1y": 83,
       "pred_5y": 173
-    },
-    {
-      "rank": 462,
-      "language": "Vim9 Script",
-      "count": 66,
-      "first_public": null,
-      "pred_1y": 81,
-      "pred_5y": 170
     },
     {
       "rank": 463,
@@ -3718,6 +3718,14 @@
     },
     {
       "rank": 464,
+      "language": "METAFONT",
+      "count": 64,
+      "first_public": null,
+      "pred_1y": 79,
+      "pred_5y": 165
+    },
+    {
+      "rank": 465,
       "language": "Oxygene",
       "count": 64,
       "first_public": 2005,
@@ -3725,7 +3733,7 @@
       "pred_5y": 165
     },
     {
-      "rank": 465,
+      "rank": 466,
       "language": "Redcode",
       "count": 64,
       "first_public": 1984,
@@ -3733,7 +3741,7 @@
       "pred_5y": 165
     },
     {
-      "rank": 466,
+      "rank": 467,
       "language": "Sieve",
       "count": 62,
       "first_public": 2001,
@@ -3741,16 +3749,8 @@
       "pred_5y": 160
     },
     {
-      "rank": 467,
-      "language": "Fancy",
-      "count": 58,
-      "first_public": null,
-      "pred_1y": 71,
-      "pred_5y": 150
-    },
-    {
       "rank": 468,
-      "language": "METAFONT",
+      "language": "Fancy",
       "count": 58,
       "first_public": null,
       "pred_1y": 71,
@@ -3762,7 +3762,7 @@
       "count": 56,
       "first_public": 2022,
       "pred_1y": 117,
-      "pred_5y": 909
+      "pred_5y": 908
     },
     {
       "rank": 470,
@@ -3785,7 +3785,7 @@
       "language": "PogoScript",
       "count": 54,
       "first_public": null,
-      "pred_1y": 67,
+      "pred_1y": 66,
       "pred_5y": 139
     },
     {
@@ -3799,10 +3799,10 @@
     {
       "rank": 474,
       "language": "SurrealQL",
-      "count": 53,
+      "count": 52,
       "first_public": 2021,
-      "pred_1y": 99,
-      "pred_5y": 605
+      "pred_1y": 97,
+      "pred_5y": 593
     },
     {
       "rank": 475,
@@ -3810,7 +3810,7 @@
       "count": 51,
       "first_public": 2022,
       "pred_1y": 106,
-      "pred_5y": 828
+      "pred_5y": 827
     },
     {
       "rank": 476,
@@ -3826,7 +3826,7 @@
       "count": 49,
       "first_public": 2021,
       "pred_1y": 91,
-      "pred_5y": 560
+      "pred_5y": 559
     },
     {
       "rank": 478,
@@ -3849,8 +3849,8 @@
       "language": "Tolk",
       "count": 47,
       "first_public": 2023,
-      "pred_1y": 116,
-      "pred_5y": 1228
+      "pred_1y": 115,
+      "pred_5y": 1227
     },
     {
       "rank": 481,
@@ -3903,42 +3903,42 @@
     {
       "rank": 487,
       "language": "EQ",
-      "count": 38,
+      "count": 39,
       "first_public": null,
-      "pred_1y": 47,
-      "pred_5y": 98
+      "pred_1y": 48,
+      "pred_5y": 101
     },
     {
       "rank": 488,
       "language": "Pro*C",
-      "count": 36,
+      "count": 37,
       "first_public": null,
-      "pred_1y": 44,
-      "pred_5y": 93
+      "pred_1y": 46,
+      "pred_5y": 95
     },
     {
       "rank": 489,
       "language": "Skript",
-      "count": 36,
+      "count": 37,
       "first_public": null,
-      "pred_1y": 44,
-      "pred_5y": 93
+      "pred_1y": 46,
+      "pred_5y": 95
     },
     {
       "rank": 490,
+      "language": "Sail",
+      "count": 35,
+      "first_public": 2014,
+      "pred_1y": 47,
+      "pred_5y": 129
+    },
+    {
+      "rank": 491,
       "language": "Nit",
       "count": 34,
       "first_public": null,
       "pred_1y": 42,
       "pred_5y": 88
-    },
-    {
-      "rank": 491,
-      "language": "Sail",
-      "count": 34,
-      "first_public": 2014,
-      "pred_1y": 46,
-      "pred_5y": 125
     },
     {
       "rank": 492,
@@ -3970,7 +3970,7 @@
       "count": 32,
       "first_public": null,
       "pred_1y": 39,
-      "pred_5y": 83
+      "pred_5y": 82
     },
     {
       "rank": 496,
@@ -4010,7 +4010,7 @@
       "count": 28,
       "first_public": 2021,
       "pred_1y": 52,
-      "pred_5y": 320
+      "pred_5y": 319
     },
     {
       "rank": 501,
@@ -4058,7 +4058,7 @@
       "count": 23,
       "first_public": 2021,
       "pred_1y": 43,
-      "pred_5y": 263
+      "pred_5y": 262
     },
     {
       "rank": 507,
@@ -4118,6 +4118,14 @@
     },
     {
       "rank": 514,
+      "language": "Compact",
+      "count": 14,
+      "first_public": null,
+      "pred_1y": 17,
+      "pred_5y": 36
+    },
+    {
+      "rank": 515,
       "language": "ISPC",
       "count": 14,
       "first_public": 2011,
@@ -4125,20 +4133,12 @@
       "pred_5y": 42
     },
     {
-      "rank": 515,
+      "rank": 516,
       "language": "SIP",
       "count": 14,
       "first_public": null,
       "pred_1y": 17,
       "pred_5y": 36
-    },
-    {
-      "rank": 516,
-      "language": "Compact",
-      "count": 13,
-      "first_public": null,
-      "pred_1y": 16,
-      "pred_5y": 34
     },
     {
       "rank": 517,
@@ -4174,7 +4174,7 @@
     },
     {
       "rank": 521,
-      "language": "CLLE",
+      "language": "BBC BASIC",
       "count": 9,
       "first_public": null,
       "pred_1y": 11,
@@ -4182,7 +4182,7 @@
     },
     {
       "rank": 522,
-      "language": "Cedar",
+      "language": "CLLE",
       "count": 9,
       "first_public": null,
       "pred_1y": 11,
@@ -4190,11 +4190,11 @@
     },
     {
       "rank": 523,
-      "language": "BBC BASIC",
-      "count": 8,
+      "language": "Cedar",
+      "count": 9,
       "first_public": null,
-      "pred_1y": 10,
-      "pred_5y": 21
+      "pred_1y": 11,
+      "pred_5y": 23
     },
     {
       "rank": 524,
@@ -4214,22 +4214,14 @@
     },
     {
       "rank": 526,
-      "language": "Device Modeling Language",
-      "count": 6,
-      "first_public": null,
-      "pred_1y": 7,
-      "pred_5y": 15
-    },
-    {
-      "rank": 527,
       "language": "Langium",
       "count": 6,
       "first_public": 2021,
       "pred_1y": 11,
-      "pred_5y": 69
+      "pred_5y": 68
     },
     {
-      "rank": 528,
+      "rank": 527,
       "language": "OMNeT++ MSG",
       "count": 6,
       "first_public": 1997,
@@ -4237,7 +4229,7 @@
       "pred_5y": 15
     },
     {
-      "rank": 529,
+      "rank": 528,
       "language": "Omgrofl",
       "count": 6,
       "first_public": 2006,
@@ -4245,8 +4237,16 @@
       "pred_5y": 15
     },
     {
-      "rank": 530,
+      "rank": 529,
       "language": "Quake",
+      "count": 6,
+      "first_public": null,
+      "pred_1y": 7,
+      "pred_5y": 15
+    },
+    {
+      "rank": 530,
+      "language": "WESL",
       "count": 6,
       "first_public": null,
       "pred_1y": 7,
@@ -4270,7 +4270,7 @@
     },
     {
       "rank": 533,
-      "language": "WESL",
+      "language": "AviSynth",
       "count": 5,
       "first_public": null,
       "pred_1y": 6,
@@ -4278,6 +4278,14 @@
     },
     {
       "rank": 534,
+      "language": "Device Modeling Language",
+      "count": 5,
+      "first_public": null,
+      "pred_1y": 6,
+      "pred_5y": 13
+    },
+    {
+      "rank": 535,
       "language": "Aleo",
       "count": 4,
       "first_public": 2021,
@@ -4285,7 +4293,7 @@
       "pred_5y": 46
     },
     {
-      "rank": 535,
+      "rank": 536,
       "language": "PL/I",
       "count": 4,
       "first_public": null,
@@ -4293,20 +4301,12 @@
       "pred_5y": 10
     },
     {
-      "rank": 536,
+      "rank": 537,
       "language": "ShellSession",
       "count": 4,
       "first_public": 1977,
       "pred_1y": 5,
       "pred_5y": 10
-    },
-    {
-      "rank": 537,
-      "language": "AviSynth",
-      "count": 3,
-      "first_public": null,
-      "pred_1y": 4,
-      "pred_5y": 8
     },
     {
       "rank": 538,
@@ -4318,6 +4318,14 @@
     },
     {
       "rank": 539,
+      "language": "TSRX",
+      "count": 3,
+      "first_public": null,
+      "pred_1y": 4,
+      "pred_5y": 8
+    },
+    {
+      "rank": 540,
       "language": "KerML",
       "count": 2,
       "first_public": null,
@@ -4325,7 +4333,7 @@
       "pred_5y": 5
     },
     {
-      "rank": 540,
+      "rank": 541,
       "language": "MiniD",
       "count": 2,
       "first_public": 2006,
@@ -4333,7 +4341,7 @@
       "pred_5y": 5
     },
     {
-      "rank": 541,
+      "rank": 542,
       "language": "NetLinx+ERB",
       "count": 2,
       "first_public": null,
@@ -4341,16 +4349,8 @@
       "pred_5y": 5
     },
     {
-      "rank": 542,
-      "language": "Skip",
-      "count": 2,
-      "first_public": null,
-      "pred_1y": 2,
-      "pred_5y": 5
-    },
-    {
       "rank": 543,
-      "language": "TSRX",
+      "language": "Skip",
       "count": 2,
       "first_public": null,
       "pred_1y": 2,
